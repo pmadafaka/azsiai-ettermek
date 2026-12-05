@@ -1,0 +1,3119 @@
+{
+ "checked": "2026-12-05",
+ "ratings_date": "2026-11-22",
+ "city": "Saskatoon",
+ "items": [
+  {
+   "id": "r224",
+   "name": "Restaurant 224 University Heights",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.8,
+   "reviews": 961,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "1820 McOrmond Dr #122, Saskatoon, SK",
+   "phone": "(306) 952-1900",
+   "website": "https://restaurant224.ca/",
+   "gmaps": "https://www.google.com/maps?cid=18130879893621019875",
+   "source_url": "https://saskatooneats.com/places/restaurant-224-university-heights/",
+   "lat": 52.147205,
+   "lon": -106.567866,
+   "dishes": [
+    "noodle bowl",
+    "wonton soup",
+    "ginger beef",
+    "salad rolls"
+   ],
+   "notes": "Kiemelkedően olcsó és bőséges; a vendégek szerint ingyen üdítő is jár.",
+   "tr": {
+    "en": {
+     "notes": "Very affordable and generous; reviewers mention a free pop."
+    },
+    "es": {
+     "notes": "Muy económico y abundante; según las reseñas, incluye refresco gratis."
+    }
+   }
+  },
+  {
+   "id": "ngonngon",
+   "name": "Ngon Ngon Restaurant",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.8,
+   "reviews": 696,
+   "hours": {
+    "mon": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "2508 8 St E B, Saskatoon, SK S7H 0V6",
+   "phone": "(639) 318-4759",
+   "website": "http://ngonngon.ca/",
+   "gmaps": "https://www.google.com/maps?cid=15332049841846317395",
+   "source_url": "https://saskatooneats.com/places/ngon-ngon-restaurant/",
+   "lat": 52.114,
+   "lon": -106.618,
+   "dishes": [
+    "vermicelli bowl",
+    "bánh mì",
+    "fresh rolls",
+    "satay"
+   ],
+   "notes": "Az egyik legjobbra értékelt vietnámi; 88% ötcsillagos értékelés.",
+   "tr": {
+    "en": {
+     "notes": "One of the top-rated Vietnamese spots; 88% five-star reviews."
+    },
+    "es": {
+     "notes": "Uno de los vietnamitas mejor valorados; 88 % de reseñas de cinco estrellas."
+    }
+   }
+  },
+  {
+   "id": "ngonngon2",
+   "name": "Ngon Ngon 2 restaurant",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.8,
+   "reviews": 716,
+   "hours": {
+    "mon": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "803 2nd Ave N, Saskatoon, SK S7K 2E2",
+   "phone": "(306) 230-8093",
+   "website": "https://2.ngonngon.ca/",
+   "gmaps": "https://www.google.com/maps?cid=3700567043113654460",
+   "source_url": "https://saskatooneats.com/places/ngon-ngon-2-restaurant/",
+   "lat": 52.139751,
+   "lon": -106.659168,
+   "dishes": [
+    "phở",
+    "bún chả Hà Nội",
+    "bánh mì",
+    "egg coffee"
+   ],
+   "notes": "Belváros-közeli; már reggel 7-kor nyit, van vietnámi tojáskávé is.",
+   "tr": {
+    "en": {
+     "notes": "Near downtown; opens at 7 am, with Vietnamese egg coffee."
+    },
+    "es": {
+     "notes": "Cerca del centro; abre a las 7:00 y tiene café de huevo vietnamita."
+    }
+   }
+  },
+  {
+   "id": "frankys",
+   "name": "Franky's Banh Mi",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.7,
+   "reviews": 319,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "18:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "18:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "18:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "18:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "167A 2 Ave S, Saskatoon, SK S7K 1K6",
+   "phone": "(306) 978-8820",
+   "website": "https://www.facebook.com/Frankys-Banh-Mi-767195186724251/",
+   "gmaps": "https://www.google.com/maps?cid=233046079780224965",
+   "source_url": "https://saskatooneats.com/places/franky-s-banh-mi/",
+   "lat": 52.126456,
+   "lon": -106.664963,
+   "dishes": [
+    "bánh mì (special combo)",
+    "satay beef",
+    "wonton soup"
+   ],
+   "notes": "Gyors, olcsó belvárosi ebéd: a város egyik legjobb bánh mìje. Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Quick, cheap downtown lunch: one of the city's best bánh mì. Closed Sundays."
+    },
+    "es": {
+     "notes": "Almuerzo rápido y barato en el centro: uno de los mejores bánh mì. Cerrado los domingos."
+    }
+   }
+  },
+  {
+   "id": "phohao",
+   "name": "Pho Hao Restaurant",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.7,
+   "reviews": 272,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "sat": [],
+    "sun": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ]
+   },
+   "address": "2218 Ave C North, Saskatoon, SK S7L 5Z2",
+   "phone": "(306) 664-9888",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=2670785768149512947",
+   "source_url": "https://saskatooneats.com/places/pho-hao-restaurant/",
+   "lat": 52.16,
+   "lon": -106.673,
+   "dishes": [
+    "vermicelli bowl",
+    "salad rolls",
+    "Vietnamese subs"
+   ],
+   "notes": "Kis, családi „hole in the wall” hely az északi ipari negyedben.",
+   "tr": {
+    "en": {
+     "notes": "Small, family-run hole in the wall in the north end."
+    },
+    "es": {
+     "notes": "Pequeño local familiar en el norte de la ciudad."
+    }
+   }
+  },
+  {
+   "id": "fuh1",
+   "name": "Fuh Station 1 - Idylwyld",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.6,
+   "reviews": 910,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "1806 Idylwyld Dr N, Saskatoon, SK S7L 1B5",
+   "phone": "(306) 652-3525",
+   "website": "https://fuhstation.ca/",
+   "gmaps": "https://www.google.com/maps?cid=12694306444193975533",
+   "source_url": "https://saskatooneats.com/places/fuh-station-1-idylwyld/",
+   "lat": 52.152722,
+   "lon": -106.670308,
+   "dishes": [
+    "phở",
+    "Ultimate vermicelli bowl",
+    "coconut coffee"
+   ],
+   "notes": "Népszerű, mindig friss tésztatálak; erős, ízes leves.",
+   "tr": {
+    "en": {
+     "notes": "Popular; fresh noodle bowls and a rich, flavourful broth."
+    },
+    "es": {
+     "notes": "Muy popular; boles de fideos frescos y un caldo sabroso."
+    }
+   }
+  },
+  {
+   "id": "mihong",
+   "name": "Mi Hong Restaurant",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.6,
+   "reviews": 501,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:30",
+      "19:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:30",
+      "19:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:30",
+      "19:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:30",
+      "19:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:30",
+      "19:30"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "811 51st St, Saskatoon, SK S7K 0X7",
+   "phone": "(306) 931-3355",
+   "website": "http://www.mihongrestaurant.ca/",
+   "gmaps": "https://www.google.com/maps?cid=14833316850904315681",
+   "source_url": "https://saskatooneats.com/places/mi-hong-restaurant/",
+   "lat": 52.172511,
+   "lon": -106.652554,
+   "dishes": [
+    "lemongrass chicken noodle bowl",
+    "tom yum",
+    "crispy rolls"
+   ],
+   "notes": "Családi hely; a citromfüves csirkés tésztatálat sokan dicsérik. Hétfőn és vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Family place; the lemongrass chicken bowl is a favourite. Closed Mon & Sun."
+    },
+    "es": {
+     "notes": "Local familiar; el bol de pollo a la hierba limón es el favorito. Cierra lunes y domingo."
+    }
+   }
+  },
+  {
+   "id": "springroll",
+   "name": "Spring Roll Restaurant",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.6,
+   "reviews": 373,
+   "hours": {
+    "mon": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "516 33rd St W, Saskatoon, SK S7L 0V8",
+   "phone": "(306) 933-2889",
+   "website": "http://springrollsaskatoon.com/",
+   "gmaps": "https://www.google.com/maps?cid=8761874310342764331",
+   "source_url": "https://saskatooneats.com/places/spring-roll-restaurant/",
+   "lat": 52.144066,
+   "lon": -106.676971,
+   "dishes": [
+    "noodle bowl",
+    "dry ribs",
+    "spicy peanut chicken"
+   ],
+   "notes": "Csendes, családi vezetésű hely a 33rd Streeten. Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Quiet, family-run spot on 33rd Street. Closed Sundays."
+    },
+    "es": {
+     "notes": "Local tranquilo y familiar en la 33rd Street. Cerrado los domingos."
+    }
+   }
+  },
+  {
+   "id": "orchid",
+   "name": "Orchid Garden Asian Food Restaurant",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.6,
+   "reviews": 301,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "489 2nd Ave N, Saskatoon, SK S7K 2C1",
+   "phone": "(306) 954-6628",
+   "website": "https://orchidgarden.ca/",
+   "gmaps": "https://www.google.com/maps?cid=3665627922276633178",
+   "source_url": "https://saskatooneats.com/places/orchid-garden-asian-food-restaurant/",
+   "lat": 52.135122,
+   "lon": -106.661147,
+   "dishes": [
+    "phở",
+    "bánh mì",
+    "rice vermicelli",
+    "deluxe wonton soup"
+   ],
+   "notes": "Nagy adagok olcsón; vietnámi és kínai ételek is.",
+   "tr": {
+    "en": {
+     "notes": "Big portions at low prices; Vietnamese and Chinese dishes."
+    },
+    "es": {
+     "notes": "Raciones grandes a buen precio; platos vietnamitas y chinos."
+    }
+   }
+  },
+  {
+   "id": "redpepper",
+   "name": "Red Pepper Restaurant",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.5,
+   "reviews": 697,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "123 3 Ave S, Saskatoon, SK S7K 1L7",
+   "phone": "(306) 477-1977",
+   "website": "https://redpepperrestaurant.ca/",
+   "gmaps": "https://www.google.com/maps?cid=15040901738847885900",
+   "source_url": "https://saskatooneats.com/places/red-pepper-restaurant/",
+   "lat": 52.128,
+   "lon": -106.663,
+   "dishes": [
+    "bánh mì",
+    "beef chow fun",
+    "coconut curry chicken"
+   ],
+   "notes": "Belvárosi kedvenc; jó bánh mì és curry.",
+   "tr": {
+    "en": {
+     "notes": "Downtown favourite; great bánh mì and curry."
+    },
+    "es": {
+     "notes": "Favorito del centro; buen bánh mì y curry."
+    }
+   }
+  },
+  {
+   "id": "whitelotus",
+   "name": "White Lotus Restaurant",
+   "cuisine": "viet",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.6,
+   "reviews": 515,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "19:00"
+     ]
+    ]
+   },
+   "address": "15 Worobetz Pl #4, Saskatoon, SK S7L 6R4",
+   "phone": "(306) 974-1060",
+   "website": "https://www.whitelotuscuisine.net/",
+   "gmaps": "https://www.google.com/maps?cid=5438550005991101092",
+   "source_url": "https://saskatooneats.com/places/white-lotus-restaurant/",
+   "lat": 52.130415,
+   "lon": -106.726513,
+   "dishes": [
+    "phở",
+    "noodle bowl",
+    "fried bananas"
+   ],
+   "notes": "Hiteles vietnámi ételek nyugaton (Blairmore); sok gluténmentes lehetőség.",
+   "tr": {
+    "en": {
+     "notes": "Authentic Vietnamese on the west side (Blairmore); many gluten-free options."
+    },
+    "es": {
+     "notes": "Vietnamita auténtico en el oeste (Blairmore); muchas opciones sin gluten."
+    }
+   }
+  },
+  {
+   "id": "summerroll",
+   "name": "Summer Roll Restaurant",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.5,
+   "reviews": 878,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "234 Primrose Dr, Saskatoon, SK S7K 6Y6",
+   "phone": "(306) 242-7655",
+   "website": "https://m.facebook.com/summerrollrestaurant/",
+   "gmaps": "https://www.google.com/maps?cid=10577864067734483106",
+   "source_url": "https://saskatooneats.com/places/summer-roll-restaurant/",
+   "lat": 52.171923,
+   "lon": -106.634066,
+   "dishes": [
+    "phở",
+    "cold rolls",
+    "pad thai"
+   ],
+   "notes": "Tiszta, ízes phőleves (Lawson Heights).",
+   "tr": {
+    "en": {
+     "notes": "Clean, flavourful phở broth (Lawson Heights)."
+    },
+    "es": {
+     "notes": "Caldo de phở limpio y sabroso (Lawson Heights)."
+    }
+   }
+  },
+  {
+   "id": "tastypho",
+   "name": "Tasty Pho 100 Restaurant",
+   "cuisine": "viet",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.8,
+   "reviews": 93,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ]
+   },
+   "address": "801 51st St #100, Saskatoon, SK S7K 5S2",
+   "phone": "(306) 220-0886",
+   "website": "https://www.tastypho100.com/",
+   "gmaps": "https://www.google.com/maps?cid=3392289608747934461",
+   "source_url": "https://saskatooneats.com/places/tasty-pho-100-restaurant/",
+   "lat": 52.17249,
+   "lon": -106.655351,
+   "dishes": [
+    "chicken phở",
+    "beef phở",
+    "curry noodle soup"
+   ],
+   "notes": "Új, kevés, de nagyon jó értékelés; csirkés phő a specialitás.",
+   "tr": {
+    "en": {
+     "notes": "Newer, few but excellent reviews; chicken phở is the speciality."
+    },
+    "es": {
+     "notes": "Más nuevo, pocas reseñas pero excelentes; especialidad: phở de pollo."
+    }
+   }
+  },
+  {
+   "id": "chefpan",
+   "name": "Chef Pan restaurant",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.9,
+   "reviews": 211,
+   "hours": {
+    "mon": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "1308 Temperance St, Saskatoon, SK S7N 0P3",
+   "phone": "(306) 713-3966",
+   "website": "https://chefpan.ca/",
+   "gmaps": "https://www.google.com/maps?cid=7776325355357606511",
+   "source_url": "https://saskatooneats.com/places/chef-pan-restaurant/",
+   "lat": 52.125563,
+   "lon": -106.638485,
+   "dishes": [
+    "roast duck",
+    "clay pot rice",
+    "garlic prawns"
+   ],
+   "notes": "A város legjobbra értékelt kínai étterme: kantoni konyha, barátságos séf. Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "The city's top-rated Chinese: Cantonese cooking, friendly chef. Closed Sundays."
+    },
+    "es": {
+     "notes": "El chino mejor valorado de la ciudad: cocina cantonesa. Cerrado los domingos."
+    }
+   }
+  },
+  {
+   "id": "goodfarmer",
+   "name": "Good Farmer Tofu Shop",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.8,
+   "reviews": 109,
+   "hours": {
+    "mon": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "tue": [],
+    "wed": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "thu": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "fri": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "sat": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "sun": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ]
+   },
+   "address": "3230 Preston Ave S #10, Saskatoon, SK S7T 0Y5",
+   "phone": "(306) 979-9992",
+   "website": "http://goodfarmertofu.com/",
+   "gmaps": "https://www.google.com/maps?cid=15824264019696291822",
+   "source_url": "https://saskatooneats.com/places/good-farmer-tofu-shop/",
+   "lat": 52.085,
+   "lon": -106.624,
+   "dishes": [
+    "tofu pudding",
+    "youtiao",
+    "stinky tofu",
+    "tofu soup"
+   ],
+   "notes": "Friss, házi tofu; a legtöbb étel $8–12. Jó reggelinek is.",
+   "tr": {
+    "en": {
+     "notes": "Fresh house-made tofu; most dishes $8–12. Good for breakfast."
+    },
+    "es": {
+     "notes": "Tofu fresco casero; la mayoría de platos $8–12. Bueno para desayunar."
+    }
+   }
+  },
+  {
+   "id": "asiankitchen",
+   "name": "Asian Kitchen",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.6,
+   "reviews": 997,
+   "hours": {
+    "mon": [
+     [
+      "16:00",
+      "24:00"
+     ]
+    ],
+    "tue": [],
+    "wed": [
+     [
+      "16:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "16:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "16:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "00:00",
+      "02:00"
+     ],
+     [
+      "16:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "02:00"
+     ],
+     [
+      "16:00",
+      "22:00"
+     ]
+    ]
+   },
+   "address": "2605 Broadway Ave, Saskatoon, SK S7J 0Z5",
+   "phone": "(306) 343-8566",
+   "website": "http://www.asiankitchensaskatoon.com/",
+   "gmaps": "https://www.google.com/maps?cid=9430199581230352625",
+   "source_url": "https://saskatooneats.com/places/asian-kitchen/",
+   "lat": 52.096395,
+   "lon": -106.656342,
+   "dishes": [
+    "ginger beef",
+    "lemon chicken",
+    "Shanghai noodles"
+   ],
+   "notes": "Kanadai-kínai elvitelre: hatalmas adagok, éjfélig nyitva.",
+   "tr": {
+    "en": {
+     "notes": "Canadian-Chinese takeout: huge portions, open till midnight."
+    },
+    "es": {
+     "notes": "Comida china-canadiense para llevar: raciones enormes, abierto hasta medianoche."
+    }
+   }
+  },
+  {
+   "id": "bowlheaven",
+   "name": "Bowl of Heaven",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.6,
+   "reviews": 397,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "wed": [],
+    "thu": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ]
+   },
+   "address": "118 21st St E, Saskatoon, SK S7K 0B6",
+   "phone": "(306) 382-2112",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=6471878311764531461",
+   "source_url": "https://saskatooneats.com/places/bowl-of-heaven/",
+   "lat": 52.127344,
+   "lon": -106.665426,
+   "dishes": [
+    "hand-pulled beef noodle soup",
+    "lamb skewers",
+    "chili oil"
+   ],
+   "notes": "Kézzel húzott tészta nyitott konyhán, a belvárosban.",
+   "tr": {
+    "en": {
+     "notes": "Hand-pulled noodles from an open kitchen, downtown."
+    },
+    "es": {
+     "notes": "Fideos estirados a mano en cocina abierta, en el centro."
+    }
+   }
+  },
+  {
+   "id": "no1noodle",
+   "name": "Number 1 Noodle House",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.5,
+   "reviews": 573,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "255 3 Ave S, Saskatoon, SK S7K 1M3",
+   "phone": "(306) 500-0916",
+   "website": "https://www.no1noodlehouse.ca/",
+   "gmaps": "https://www.google.com/maps?cid=9618813969611445397",
+   "source_url": "https://saskatooneats.com/places/number-1-noodle-house/",
+   "lat": 52.126914,
+   "lon": -106.662911,
+   "dishes": [
+    "beef noodle soup",
+    "cumin lamb noodles",
+    "smashed cucumbers"
+   ],
+   "notes": "Sanhszi tésztakonyha: kézzel húzott és vágott tészta, nagy adagok.",
+   "tr": {
+    "en": {
+     "notes": "Shanxi noodle house: hand-pulled and hand-cut noodles, big portions."
+    },
+    "es": {
+     "notes": "Casa de fideos de Shanxi: fideos hechos a mano, raciones grandes."
+    }
+   }
+  },
+  {
+   "id": "kingduck",
+   "name": "King of Duck",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.5,
+   "reviews": 133,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "tue": [],
+    "wed": [],
+    "thu": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ]
+   },
+   "address": "135 20th St W, Saskatoon, SK S7M 1M6",
+   "phone": "(306) 500-2228",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=5119573958728425774",
+   "source_url": "https://saskatooneats.com/places/king-of-duck/",
+   "lat": 52.125967,
+   "lon": -106.671557,
+   "dishes": [
+    "Peking duck",
+    "BBQ pork",
+    "crispy pork",
+    "soup dumplings"
+   ],
+   "notes": "Pekingi kacsa és sült hús (char siu) jó áron.",
+   "tr": {
+    "en": {
+     "notes": "Peking duck and BBQ meats at good prices."
+    },
+    "es": {
+     "notes": "Pato pekinés y carnes asadas a buen precio."
+    }
+   }
+  },
+  {
+   "id": "yiphong",
+   "name": "Yip Hong's Dim Sum Restaurant",
+   "cuisine": "chinese",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.2,
+   "reviews": 1357,
+   "hours": {
+    "mon": [
+     [
+      "10:45",
+      "20:45"
+     ]
+    ],
+    "tue": [],
+    "wed": [
+     [
+      "10:45",
+      "20:45"
+     ]
+    ],
+    "thu": [
+     [
+      "10:45",
+      "20:45"
+     ]
+    ],
+    "fri": [
+     [
+      "10:45",
+      "20:45"
+     ]
+    ],
+    "sat": [
+     [
+      "09:45",
+      "20:45"
+     ]
+    ],
+    "sun": [
+     [
+      "09:45",
+      "20:45"
+     ]
+    ]
+   },
+   "address": "3140 Preston Ave S, Saskatoon, SK S7T 0W7",
+   "phone": "(306) 956-3375",
+   "website": "http://www.yiphongsdimsum.com/",
+   "gmaps": "https://www.google.com/maps?cid=11858092585345313460",
+   "source_url": "https://saskatooneats.com/places/yip-hong-s-dim-sum-restaurant/",
+   "lat": 52.087,
+   "lon": -106.626,
+   "dishes": [
+    "dim sum",
+    "sticky rice",
+    "shrimp dumplings"
+   ],
+   "notes": "A legnépszerűbb dim sum; QR-kódos rendelés, robotpincér.",
+   "tr": {
+    "en": {
+     "notes": "The most popular dim sum; QR ordering and a robot server."
+    },
+    "es": {
+     "notes": "El dim sum más popular; pedido por QR y robot camarero."
+    }
+   }
+  },
+  {
+   "id": "dragonemperor",
+   "name": "Dragon Emperor Dim Sum",
+   "cuisine": "chinese",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.2,
+   "reviews": 328,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "tue": [],
+    "wed": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "sat": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "sun": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ]
+   },
+   "address": "129 Avenue I S, Saskatoon, SK S7M 1X7",
+   "phone": "(306) 979-9669",
+   "website": "https://dragonemperordimsum.ca/",
+   "gmaps": "https://www.google.com/maps?cid=6537901488482999720",
+   "source_url": "https://saskatooneats.com/places/dragon-emperor-dim-sum/",
+   "lat": 52.128013,
+   "lon": -106.683321,
+   "dishes": [
+    "dim sum",
+    "steamed shrimp dumplings",
+    "crab rangoon"
+   ],
+   "notes": "Kantoni dim sum; vannak külön termek és karaoke is.",
+   "tr": {
+    "en": {
+     "notes": "Cantonese dim sum; private rooms and karaoke."
+    },
+    "es": {
+     "notes": "Dim sum cantonés; salas privadas y karaoke."
+    }
+   }
+  },
+  {
+   "id": "happylamb",
+   "name": "Happy Lamb Hot Pot",
+   "cuisine": "chinese",
+   "tier": 2,
+   "tier_est": true,
+   "rating": 4.2,
+   "reviews": 975,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ]
+   },
+   "address": "1701 Preston Ave N #140, Saskatoon, SK S7N 4V2",
+   "phone": "(306) 979-8877",
+   "website": "https://happylambhotpotca.com/",
+   "gmaps": "https://www.google.com/maps?cid=15157412612133116238",
+   "source_url": "https://saskatooneats.com/places/happy-lamb-hot-pot/",
+   "lat": 52.147,
+   "lon": -106.622,
+   "dishes": [
+    "hot pot (AYCE)",
+    "spicy broth",
+    "lamb"
+   ],
+   "notes": "„Amennyit csak bírsz” hot pot (mongol bárányos leves).",
+   "tr": {
+    "en": {
+     "notes": "All-you-can-eat Mongolian lamb hot pot."
+    },
+    "es": {
+     "notes": "Hot pot mongol de cordero, todo lo que puedas comer."
+    }
+   }
+  },
+  {
+   "id": "delight",
+   "name": "Delight+ Chinese Cuisine",
+   "cuisine": "buffet",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.3,
+   "reviews": 623,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ]
+   },
+   "address": "3126 Clarence Ave S #118, Saskatoon, SK S7T 0C9",
+   "phone": "(306) 952-1686",
+   "website": "http://delighttianyuege.com/",
+   "gmaps": "https://www.google.com/maps?cid=18404460563963616256",
+   "source_url": "https://saskatooneats.com/places/delight-chinese-cuisine/",
+   "lat": 52.085,
+   "lon": -106.648,
+   "dishes": [
+    "lunch buffet",
+    "hot pot",
+    "kung pao chicken"
+   ],
+   "notes": "Kínai ebédbüfé „a város legjobb árán” (Stonebridge).",
+   "tr": {
+    "en": {
+     "notes": "Chinese lunch buffet at the \"best price in town\" (Stonebridge)."
+    },
+    "es": {
+     "notes": "Bufé chino de almuerzo \"al mejor precio\" (Stonebridge)."
+    }
+   }
+  },
+  {
+   "id": "raku",
+   "name": "Sushi Raku",
+   "cuisine": "japanese",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.7,
+   "reviews": 908,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "239 Idylwyld Dr S, Saskatoon, SK S7M 1L6",
+   "phone": "(306) 244-1100",
+   "website": "https://sushiraku.ca/",
+   "gmaps": "https://www.google.com/maps?cid=3231608241656448000",
+   "source_url": "https://saskatooneats.com/places/sushi-raku/",
+   "lat": 52.126437,
+   "lon": -106.670635,
+   "dishes": [
+    "special rolls",
+    "bento box",
+    "chicken karaage",
+    "takoyaki"
+   ],
+   "notes": "A legjobbra értékelt sushizó; vegán és gluténmentes lehetőségek is.",
+   "tr": {
+    "en": {
+     "notes": "Top-rated sushi spot; vegan and gluten-free options."
+    },
+    "es": {
+     "notes": "El sushi mejor valorado; opciones veganas y sin gluten."
+    }
+   }
+  },
+  {
+   "id": "japabowl",
+   "name": "Cafe Japa Bowl",
+   "cuisine": "japanese",
+   "tier": 2,
+   "tier_est": true,
+   "rating": 4.7,
+   "reviews": 818,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "13:45"
+     ],
+     [
+      "16:30",
+      "20:45"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "13:45"
+     ],
+     [
+      "16:30",
+      "20:45"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "13:45"
+     ],
+     [
+      "16:30",
+      "20:45"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "13:45"
+     ],
+     [
+      "16:30",
+      "20:45"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "13:45"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "20:00"
+     ]
+    ]
+   },
+   "address": "821 Broadway Ave, Saskatoon, SK S7N 1B5",
+   "phone": "(306) 954-5272",
+   "website": "http://japabowl.com/",
+   "gmaps": "https://www.google.com/maps?cid=17283580221319157339",
+   "source_url": "https://saskatooneats.com/places/cafe-japa-bowl/",
+   "lat": 52.11719,
+   "lon": -106.656439,
+   "dishes": [
+    "spicy beef ramen",
+    "chicken karaage",
+    "tonkatsu rice"
+   ],
+   "notes": "Ramen és japán tálak a Broadway-n; a legjobbra értékelt ramenező.",
+   "tr": {
+    "en": {
+     "notes": "Ramen and Japanese bowls on Broadway; top-rated ramen spot."
+    },
+    "es": {
+     "notes": "Ramen y boles japoneses en Broadway; el ramen mejor valorado."
+    }
+   }
+  },
+  {
+   "id": "oomori",
+   "name": "OOMORI Japanese Kitchen",
+   "cuisine": "japanese",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.6,
+   "reviews": 382,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "1202 Emerson Ave Unit 110, Saskatoon, SK S7H 0V6",
+   "phone": "(639) 560-2211",
+   "website": "https://oomorijapan.com/",
+   "gmaps": "https://www.google.com/maps?cid=9575073756137785326",
+   "source_url": "https://saskatooneats.com/places/oomori-japanese-kitchen/",
+   "lat": 52.113998,
+   "lon": -106.616757,
+   "dishes": [
+    "bento box",
+    "unagi",
+    "Dragon on Fire roll"
+   ],
+   "notes": "Bőséges bento és sushi kedvező áron.",
+   "tr": {
+    "en": {
+     "notes": "Generous bento and sushi at fair prices."
+    },
+    "es": {
+     "notes": "Bento y sushi abundantes a buen precio."
+    }
+   }
+  },
+  {
+   "id": "october",
+   "name": "October Authentic Asian Cuisine",
+   "cuisine": "japanese",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.5,
+   "reviews": 1146,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ]
+   },
+   "address": "3010 Arlington Ave, Saskatoon, SK S7J 2J9",
+   "phone": "(639) 998-2222",
+   "website": "http://www.octoberasiancuisine.com/",
+   "gmaps": "https://www.google.com/maps?cid=1517544740057701311",
+   "source_url": "https://saskatooneats.com/places/october-authentic-asian-cuisine/",
+   "lat": 52.094937,
+   "lon": -106.614551,
+   "dishes": [
+    "tonkotsu ramen",
+    "miso ramen",
+    "red dragon roll"
+   ],
+   "notes": "Tonkotsu és miso ramen, sushi; sok értékelés, stabil minőség.",
+   "tr": {
+    "en": {
+     "notes": "Tonkotsu and miso ramen plus sushi; many reviews, consistent."
+    },
+    "es": {
+     "notes": "Ramen tonkotsu y miso, sushi; muchas reseñas, calidad constante."
+    }
+   }
+  },
+  {
+   "id": "ricebox",
+   "name": "RICE BOX",
+   "cuisine": "korean",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.8,
+   "reviews": 114,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "11:30",
+      "20:45"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "20:45"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "20:45"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "20:45"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "20:45"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "20:45"
+     ]
+    ]
+   },
+   "address": "613 8 St E, Saskatoon, SK S7H 0R1",
+   "phone": "(306) 500-0811",
+   "website": "http://riceboxca.com/",
+   "gmaps": "https://www.google.com/maps?cid=4025710346861842463",
+   "source_url": "https://saskatooneats.com/places/rice-box/",
+   "lat": 52.114705,
+   "lon": -106.656757,
+   "dishes": [
+    "bulgogi",
+    "bibimbap",
+    "rice burger"
+   ],
+   "notes": "Kis koreai hely a 8th Streeten; bulgogi és bibimbap.",
+   "tr": {
+    "en": {
+     "notes": "Small Korean spot on 8th Street; bulgogi and bibimbap."
+    },
+    "es": {
+     "notes": "Pequeño local coreano en la 8th Street; bulgogi y bibimbap."
+    }
+   }
+  },
+  {
+   "id": "moto",
+   "name": "Moto Korean / Japanese Kitchen + Bar",
+   "cuisine": "korean",
+   "tier": 3,
+   "tier_est": true,
+   "rating": 4.6,
+   "reviews": 301,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "112 20th St W, Saskatoon, SK S7M 0W6",
+   "phone": "(306) 954-6686",
+   "website": "https://www.instagram.com/moto_japanese_kitchen/",
+   "gmaps": "https://www.google.com/maps?cid=13838920399941841315",
+   "source_url": "https://saskatooneats.com/places/moto-korean-japanese-kitchen-bar/",
+   "lat": 52.126152,
+   "lon": -106.674278,
+   "dishes": [
+    "K-BBQ / yakiniku",
+    "bibimbap",
+    "kaiseki menu"
+   ],
+   "notes": "Koreai grill és japán kaiseki menü; különleges alkalomra.",
+   "tr": {
+    "en": {
+     "notes": "Korean BBQ and a Japanese kaiseki menu; good for occasions."
+    },
+    "es": {
+     "notes": "Barbacoa coreana y menú kaiseki japonés; para ocasiones especiales."
+    }
+   }
+  },
+  {
+   "id": "oreno",
+   "name": "ORENO KOREAN BBQ, HOT POT & SUSHI",
+   "cuisine": "korean",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.7,
+   "reviews": 557,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "615 8 St E, Saskatoon, SK S7H 0R1",
+   "phone": "(306) 952-3555",
+   "website": "http://orenobbq.com/",
+   "gmaps": "https://www.google.com/maps?cid=14750659984494025521",
+   "source_url": "https://saskatooneats.com/places/oreno-korean-bbq-hot-pot-and-sushi/",
+   "lat": 52.114705,
+   "lon": -106.656757,
+   "dishes": [
+    "Korean BBQ",
+    "all-you-can-eat hot pot",
+    "sukiyaki"
+   ],
+   "notes": "A legjobbra értékelt koreai grill és hot pot. Csak vacsora; hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Top-rated Korean BBQ and hot pot. Dinner only; closed Mondays."
+    },
+    "es": {
+     "notes": "La barbacoa coreana y hot pot mejor valorada. Solo cenas; cerrado los lunes."
+    }
+   }
+  },
+  {
+   "id": "heychicken",
+   "name": "Hey Fried Chicken",
+   "cuisine": "korean",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.8,
+   "reviews": 1645,
+   "hours": {
+    "mon": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:30",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:30",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:30",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:30",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:30",
+      "23:00"
+     ]
+    ]
+   },
+   "address": "527 Nelson Rd, Saskatoon, SK S7W 0C4",
+   "phone": "(306) 978-7778",
+   "website": "http://heyfriedchicken.com/",
+   "gmaps": "https://www.google.com/maps?cid=3298691689400099754",
+   "source_url": "https://saskatooneats.com/places/hey-fried-chicken/",
+   "lat": 52.150929,
+   "lon": -106.567849,
+   "dishes": [
+    "Korean fried chicken",
+    "kimchi fried rice",
+    "boba"
+   ],
+   "notes": "Koreai sült csirke; 1600+ értékelés, 4.8 csillag.",
+   "tr": {
+    "en": {
+     "notes": "Korean fried chicken; 1,600+ reviews at 4.8 stars."
+    },
+    "es": {
+     "notes": "Pollo frito coreano; más de 1.600 reseñas con 4,8."
+    }
+   }
+  },
+  {
+   "id": "gimbap2go",
+   "name": "Gimbap2Go",
+   "cuisine": "korean",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.9,
+   "reviews": 63,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:30"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "311 Cope Ln #106, Saskatoon, SK S7T 0G3",
+   "phone": "(306) 280-9664",
+   "website": "https://gimbap2go.ca/",
+   "gmaps": "https://www.google.com/maps?cid=16845500719842285682",
+   "source_url": "https://saskatooneats.com/places/gimbap2go/",
+   "lat": 52.084877,
+   "lon": -106.642165,
+   "dishes": [
+    "gimbap",
+    "tteokbokki",
+    "samgak"
+   ],
+   "notes": "Gimbap és koreai utcai ételek olcsón (Stonebridge). Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Gimbap and Korean street food, cheap (Stonebridge). Closed Sundays."
+    },
+    "es": {
+     "notes": "Gimbap y comida callejera coreana barata (Stonebridge). Cerrado los domingos."
+    }
+   }
+  },
+  {
+   "id": "dianes",
+   "name": "Diane's Kitchen",
+   "cuisine": "korean",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.5,
+   "reviews": 497,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "19:00"
+     ]
+    ]
+   },
+   "address": "1517 11th St W, Saskatoon, SK S7M 1H4",
+   "phone": "(306) 244-3663",
+   "website": "http://www.dianeskitchen.ca/",
+   "gmaps": "https://www.google.com/maps?cid=3761324694235589149",
+   "source_url": "https://saskatooneats.com/places/diane-s-kitchen/",
+   "lat": 52.114505,
+   "lon": -106.693717,
+   "dishes": [
+    "Korean fried chicken",
+    "japchae",
+    "tteokbokki"
+   ],
+   "notes": "Régi, családi koreai konyha (Holiday Park).",
+   "tr": {
+    "en": {
+     "notes": "Long-standing family Korean kitchen (Holiday Park)."
+    },
+    "es": {
+     "notes": "Cocina coreana familiar de toda la vida (Holiday Park)."
+    }
+   }
+  },
+  {
+   "id": "goldenpagoda",
+   "name": "Golden Pagoda Burmese Asian Restaurant",
+   "cuisine": "sea",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.8,
+   "reviews": 322,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "411 2nd Ave N #3, Saskatoon, SK S7K 2B9",
+   "phone": "(306) 668-9114",
+   "website": "http://www.goldenpagoda.ca/",
+   "gmaps": "https://www.google.com/maps?cid=1754789254254123287",
+   "source_url": "https://saskatooneats.com/places/golden-pagoda-burmese-asian-restaurant/",
+   "lat": 52.131802,
+   "lon": -106.660767,
+   "dishes": [
+    "laksa",
+    "curry",
+    "coconut chicken soup",
+    "samosas"
+   ],
+   "notes": "Burmai konyha, nagy adagok; a legjobbra értékelt délkelet-ázsiai hely. Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Burmese cooking, large portions; the top-rated Southeast Asian spot. Closed Sundays."
+    },
+    "es": {
+     "notes": "Cocina birmana, raciones grandes; el sudeste asiático mejor valorado. Cerrado los domingos."
+    }
+   }
+  },
+  {
+   "id": "keos",
+   "name": "Keo's Kitchen",
+   "cuisine": "sea",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.3,
+   "reviews": 910,
+   "hours": {
+    "mon": [
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "16:30",
+      "20:00"
+     ]
+    ]
+   },
+   "address": "1808 Broadway Ave, Saskatoon, SK S7H 2B7",
+   "phone": "(306) 652-2533",
+   "website": "https://www.keoskitchen.ca/",
+   "gmaps": "https://www.google.com/maps?cid=13503966955215671145",
+   "source_url": "https://saskatooneats.com/places/keo-s-kitchen/",
+   "lat": 52.107904,
+   "lon": -106.657145,
+   "dishes": [
+    "coconut rice",
+    "red curry",
+    "masaman curry",
+    "dancing prawns"
+   ],
+   "notes": "Thai és laoszi klasszikus a Broadway-n; csak vacsora.",
+   "tr": {
+    "en": {
+     "notes": "Thai and Lao classic on Broadway; dinner only."
+    },
+    "es": {
+     "notes": "Clásico tailandés y laosiano en Broadway; solo cenas."
+    }
+   }
+  },
+  {
+   "id": "sulu",
+   "name": "SULU Restaurant",
+   "cuisine": "fusion",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.7,
+   "reviews": 146,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "16:00",
+      "21:30"
+     ]
+    ],
+    "wed": [
+     [
+      "16:00",
+      "21:30"
+     ]
+    ],
+    "thu": [
+     [
+      "16:00",
+      "21:30"
+     ]
+    ],
+    "fri": [
+     [
+      "16:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "16:00",
+      "24:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "226 2 Ave S, Saskatoon, SK S7K 1K9",
+   "phone": "(306) 986-3194",
+   "website": "https://www.suluyxe.ca/",
+   "gmaps": "https://www.google.com/maps?cid=5485507967505296972",
+   "source_url": "https://saskatooneats.com/places/sulu-restaurant/",
+   "lat": 52.126334,
+   "lon": -106.664929,
+   "dishes": [
+    "beef skewers",
+    "mushroom bao",
+    "Korean fried chicken",
+    "sake"
+   ],
+   "notes": "Izakaya-stílusú tapas és koktélok; randihoz ideális. Hétfőn és vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Izakaya-style small plates and cocktails; great for a date. Closed Mon & Sun."
+    },
+    "es": {
+     "notes": "Tapas estilo izakaya y cócteles; ideal para una cita. Cierra lunes y domingo."
+    }
+   }
+  },
+  {
+   "id": "seasoned",
+   "name": "Seasoned",
+   "cuisine": "fusion",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.6,
+   "reviews": 578,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "230 21st St E, Saskatoon, SK S7K 0B9",
+   "phone": "(306) 653-5202",
+   "website": "https://www.seasonedfusion.ca/",
+   "gmaps": "https://www.google.com/maps?cid=7194317898730245688",
+   "source_url": "https://saskatooneats.com/places/seasoned/",
+   "lat": 52.127344,
+   "lon": -106.665426,
+   "dishes": [
+    "ramen",
+    "vegan ginger beef",
+    "spring rolls"
+   ],
+   "notes": "Ázsiai fúziós, sok vegán és gluténmentes étellel. Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Asian fusion with many vegan and gluten-free dishes. Closed Sundays."
+    },
+    "es": {
+     "notes": "Fusión asiática con muchos platos veganos y sin gluten. Cerrado los domingos."
+    }
+   }
+  },
+  {
+   "id": "oddcouple",
+   "name": "Odd Couple Restaurant",
+   "cuisine": "fusion",
+   "tier": 2,
+   "tier_est": true,
+   "rating": 4.7,
+   "reviews": 1024,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "228 20th St W, Saskatoon, SK S7M 0W9",
+   "phone": "(306) 668-8889",
+   "website": "http://oddcouple.ca/",
+   "gmaps": "https://www.google.com/maps?cid=18412287042655089793",
+   "source_url": "https://saskatooneats.com/places/odd-couple-restaurant/",
+   "lat": 52.126387,
+   "lon": -106.67279,
+   "dishes": [
+    "maple bacon fried rice",
+    "kung pao chicken",
+    "beef tenderloin",
+    "Feature Set for 2"
+   ],
+   "notes": "Kantoni–vietnámi–thai fúzió helyi alapanyagokból; a „Feature Set for 2” vacsora jó ár-érték arányú. Foglalás ajánlott. Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Cantonese–Vietnamese–Thai fusion with local ingredients; the \"Feature Set for 2\" dinner is great value. Reservations suggested. Closed Sundays."
+    },
+    "es": {
+     "notes": "Fusión cantonesa, vietnamita y tailandesa con ingredientes locales; el menú \"Feature Set for 2\" tiene muy buena relación calidad-precio. Se recomienda reservar. Cerrado los domingos."
+    }
+   }
+  },
+  {
+   "id": "goforsushi",
+   "name": "Go For Sushi Buffet",
+   "cuisine": "buffet",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.1,
+   "reviews": 1684,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "address": "2105 8 St E, Saskatoon, SK S7H 0T8",
+   "phone": "(306) 931-8898",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=17367718248072791226",
+   "source_url": "https://saskatooneats.com/places/go-for-sushi-buffet/",
+   "lat": 52.114852,
+   "lon": -106.623876,
+   "dishes": [
+    "sushi & sashimi (AYCE)",
+    "crab legs"
+   ],
+   "notes": "„Amennyit csak bírsz” sushi iPades rendeléssel.",
+   "tr": {
+    "en": {
+     "notes": "All-you-can-eat sushi, ordered on an iPad."
+    },
+    "es": {
+     "notes": "Sushi a voluntad, con pedido en iPad."
+    }
+   }
+  },
+  {
+   "id": "bestasia",
+   "name": "Best Asia Buffet",
+   "cuisine": "buffet",
+   "tier": 2,
+   "tier_est": true,
+   "rating": 4.0,
+   "reviews": 1488,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ]
+   },
+   "address": "419 Circle Dr E #300, Saskatoon, SK S7K 4B4",
+   "phone": "(306) 974-5611",
+   "website": "http://asiabuffet.ca/",
+   "gmaps": "https://www.google.com/maps?cid=14298856355902568553",
+   "source_url": "https://saskatooneats.com/places/best-asia-buffet/",
+   "lat": 52.15713,
+   "lon": -106.664046,
+   "dishes": [
+    "Asian & Western buffet",
+    "sushi",
+    "soft-serve"
+   ],
+   "notes": "Nagy ázsiai és nyugati büfé, sushi és fagylalt is. Hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Big Asian and Western buffet with sushi and soft-serve. Closed Mondays."
+    },
+    "es": {
+     "notes": "Gran bufé asiático y occidental, con sushi y helado. Cerrado los lunes."
+    }
+   }
+  }
+ ]
+}
