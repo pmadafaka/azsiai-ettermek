@@ -3982,6 +3982,304 @@
      "notes": "Hot dogs coreanos de arroz, croffles y bubble tea (Stonebridge)."
     }
    }
+  },
+  {
+   "id": "oomori2",
+   "name": "OOMORI Japanese Kitchen (University Heights)",
+   "cuisine": "japanese",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.7,
+   "reviews": 71,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "1824 McOrmond Dr #142, Saskatoon, SK S7S 0A5",
+   "phone": "(639) 560-0391",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=5073731190314847923",
+   "source_url": "https://saskatooneats.com/places/oomori-japanese-kitchen-university-heights/",
+   "manual": false,
+   "lat": 52.14765,
+   "lon": -106.568546,
+   "dishes": [
+    "tempura box",
+    "bento box",
+    "spicy beef ramen",
+    "chicken teriyaki"
+   ],
+   "notes": "Az OOMORI második üzlete (University Heights): ugyanaz a bőséges bento és ramen.",
+   "tr": {
+    "en": {
+     "notes": "OOMORI's second location (University Heights): the same generous bento and ramen."
+    },
+    "es": {
+     "notes": "Segundo local de OOMORI (University Heights): los mismos bento y ramen abundantes."
+    }
+   }
+  },
+  {
+   "id": "fuzion",
+   "name": "Fuzion Sushi",
+   "cuisine": "japanese",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.2,
+   "reviews": 216,
+   "hours": {
+    "mon": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "100 2 Ave S #2, Saskatoon, SK S7K 1K5",
+   "phone": "(306) 244-2005",
+   "website": "http://www.fuzionsushi.com/",
+   "gmaps": "https://www.google.com/maps?cid=10509177936052753456",
+   "source_url": "https://saskatooneats.com/places/fuzion-sushi/",
+   "manual": false,
+   "lat": 52.129,
+   "lon": -106.663,
+   "dishes": [
+    "bento box",
+    "poke bowl",
+    "ramen",
+    "tropical roll"
+   ],
+   "notes": "Családi sushizó a belvárosban több mint 15 éve; bento, poke, ramen és bubble tea. Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Family-run downtown sushi spot for 15+ years; bento, poke, ramen and bubble tea. Closed Sundays."
+    },
+    "es": {
+     "notes": "Sushi familiar en el centro desde hace más de 15 años; bento, poke, ramen y bubble tea. Cerrado los domingos."
+    }
+   }
+  },
+  {
+   "id": "newisland",
+   "name": "New Island Sushi",
+   "cuisine": "buffet",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.1,
+   "reviews": 1418,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "2036 Quebec Ave, Saskatoon, SK S7K 1W5",
+   "phone": "(306) 373-8188",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=7330211727192684640",
+   "source_url": "https://saskatooneats.com/places/new-island-sushi-north-industrial/",
+   "manual": false,
+   "lat": 52.157604,
+   "lon": -106.662998,
+   "dishes": [
+    "all-you-can-eat sushi",
+    "black dragon roll",
+    "salmon belly",
+    "green tea ice cream"
+   ],
+   "notes": "„Amennyit csak bírsz” sushi, sok értékeléssel (Quebec Ave); a vendégek a vulkán tekercset ajánlják.",
+   "tr": {
+    "en": {
+     "notes": "All-you-can-eat sushi with lots of reviews (Quebec Ave); guests recommend the volcano roll."
+    },
+    "es": {
+     "notes": "Sushi a voluntad con muchas reseñas (Quebec Ave); recomiendan el volcano roll."
+    }
+   }
+  },
+  {
+   "id": "mas",
+   "name": "Ma's Sushi",
+   "cuisine": "japanese",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.4,
+   "reviews": 132,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "20:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "20:00"
+     ]
+    ]
+   },
+   "address": "810 Centennial Blvd #43, Warman, SK",
+   "phone": "(306) 881-9008",
+   "website": "https://www.massushisk.com/",
+   "gmaps": "https://www.google.com/maps?cid=350647301455462172",
+   "source_url": "https://saskatooneats.com/places/ma-s-sushi/",
+   "manual": false,
+   "lat": 52.331,
+   "lon": -106.579,
+   "dishes": [
+    "sushi platters",
+    "dynamite roll",
+    "yam tempura"
+   ],
+   "notes": "Kedves, családi sushizó Warmanben (kb. 20 perc Saskatoontól); friss alapanyagok, jó árak.",
+   "tr": {
+    "en": {
+     "notes": "Friendly family sushi spot in Warman (about 20 min from Saskatoon); fresh ingredients, fair prices."
+    },
+    "es": {
+     "notes": "Sushi familiar y amable en Warman (a unos 20 min de Saskatoon); ingredientes frescos y buenos precios."
+    }
+   }
   }
  ]
 }
