@@ -60,6 +60,7 @@
    "website": "https://restaurant224.ca/",
    "gmaps": "https://www.google.com/maps?cid=18130879893621019875",
    "source_url": "https://saskatooneats.com/places/restaurant-224-university-heights/",
+   "manual": false,
    "lat": 52.147205,
    "lon": -106.567866,
    "dishes": [
@@ -135,6 +136,7 @@
    "website": "http://ngonngon.ca/",
    "gmaps": "https://www.google.com/maps?cid=15332049841846317395",
    "source_url": "https://saskatooneats.com/places/ngon-ngon-restaurant/",
+   "manual": false,
    "lat": 52.114,
    "lon": -106.618,
    "dishes": [
@@ -210,6 +212,7 @@
    "website": "https://2.ngonngon.ca/",
    "gmaps": "https://www.google.com/maps?cid=3700567043113654460",
    "source_url": "https://saskatooneats.com/places/ngon-ngon-2-restaurant/",
+   "manual": false,
    "lat": 52.139751,
    "lon": -106.659168,
    "dishes": [
@@ -280,6 +283,7 @@
    "website": "https://www.facebook.com/Frankys-Banh-Mi-767195186724251/",
    "gmaps": "https://www.google.com/maps?cid=233046079780224965",
    "source_url": "https://saskatooneats.com/places/franky-s-banh-mi/",
+   "manual": false,
    "lat": 52.126456,
    "lon": -106.664963,
    "dishes": [
@@ -349,6 +353,7 @@
    "website": null,
    "gmaps": "https://www.google.com/maps?cid=2670785768149512947",
    "source_url": "https://saskatooneats.com/places/pho-hao-restaurant/",
+   "manual": false,
    "lat": 52.16,
    "lon": -106.673,
    "dishes": [
@@ -423,6 +428,7 @@
    "website": "https://fuhstation.ca/",
    "gmaps": "https://www.google.com/maps?cid=12694306444193975533",
    "source_url": "https://saskatooneats.com/places/fuh-station-1-idylwyld/",
+   "manual": false,
    "lat": 52.152722,
    "lon": -106.670308,
    "dishes": [
@@ -507,6 +513,7 @@
    "website": "http://www.mihongrestaurant.ca/",
    "gmaps": "https://www.google.com/maps?cid=14833316850904315681",
    "source_url": "https://saskatooneats.com/places/mi-hong-restaurant/",
+   "manual": false,
    "lat": 52.172511,
    "lon": -106.652554,
    "dishes": [
@@ -576,6 +583,7 @@
    "website": "http://springrollsaskatoon.com/",
    "gmaps": "https://www.google.com/maps?cid=8761874310342764331",
    "source_url": "https://saskatooneats.com/places/spring-roll-restaurant/",
+   "manual": false,
    "lat": 52.144066,
    "lon": -106.676971,
    "dishes": [
@@ -650,6 +658,7 @@
    "website": "https://orchidgarden.ca/",
    "gmaps": "https://www.google.com/maps?cid=3665627922276633178",
    "source_url": "https://saskatooneats.com/places/orchid-garden-asian-food-restaurant/",
+   "manual": false,
    "lat": 52.135122,
    "lon": -106.661147,
    "dishes": [
@@ -725,6 +734,7 @@
    "website": "https://redpepperrestaurant.ca/",
    "gmaps": "https://www.google.com/maps?cid=15040901738847885900",
    "source_url": "https://saskatooneats.com/places/red-pepper-restaurant/",
+   "manual": false,
    "lat": 52.128,
    "lon": -106.663,
    "dishes": [
@@ -799,6 +809,7 @@
    "website": "https://www.whitelotuscuisine.net/",
    "gmaps": "https://www.google.com/maps?cid=5438550005991101092",
    "source_url": "https://saskatooneats.com/places/white-lotus-restaurant/",
+   "manual": false,
    "lat": 52.130415,
    "lon": -106.726513,
    "dishes": [
@@ -873,6 +884,7 @@
    "website": "https://m.facebook.com/summerrollrestaurant/",
    "gmaps": "https://www.google.com/maps?cid=10577864067734483106",
    "source_url": "https://saskatooneats.com/places/summer-roll-restaurant/",
+   "manual": false,
    "lat": 52.171923,
    "lon": -106.634066,
    "dishes": [
@@ -947,6 +959,7 @@
    "website": "https://www.tastypho100.com/",
    "gmaps": "https://www.google.com/maps?cid=3392289608747934461",
    "source_url": "https://saskatooneats.com/places/tasty-pho-100-restaurant/",
+   "manual": false,
    "lat": 52.17249,
    "lon": -106.655351,
    "dishes": [
@@ -1016,6 +1029,7 @@
    "website": "https://chefpan.ca/",
    "gmaps": "https://www.google.com/maps?cid=7776325355357606511",
    "source_url": "https://saskatooneats.com/places/chef-pan-restaurant/",
+   "manual": false,
    "lat": 52.125563,
    "lon": -106.638485,
    "dishes": [
@@ -1085,6 +1099,7 @@
    "website": "http://goodfarmertofu.com/",
    "gmaps": "https://www.google.com/maps?cid=15824264019696291822",
    "source_url": "https://saskatooneats.com/places/good-farmer-tofu-shop/",
+   "manual": false,
    "lat": 52.085,
    "lon": -106.624,
    "dishes": [
@@ -1163,6 +1178,7 @@
    "website": "http://www.asiankitchensaskatoon.com/",
    "gmaps": "https://www.google.com/maps?cid=9430199581230352625",
    "source_url": "https://saskatooneats.com/places/asian-kitchen/",
+   "manual": false,
    "lat": 52.096395,
    "lon": -106.656342,
    "dishes": [
@@ -1248,6 +1264,7 @@
    "website": null,
    "gmaps": "https://www.google.com/maps?cid=6471878311764531461",
    "source_url": "https://saskatooneats.com/places/bowl-of-heaven/",
+   "manual": false,
    "lat": 52.127344,
    "lon": -106.665426,
    "dishes": [
@@ -1322,6 +1339,7 @@
    "website": "https://www.no1noodlehouse.ca/",
    "gmaps": "https://www.google.com/maps?cid=9618813969611445397",
    "source_url": "https://saskatooneats.com/places/number-1-noodle-house/",
+   "manual": false,
    "lat": 52.126914,
    "lon": -106.662911,
    "dishes": [
@@ -1406,6 +1424,7 @@
    "website": null,
    "gmaps": "https://www.google.com/maps?cid=5119573958728425774",
    "source_url": "https://saskatooneats.com/places/king-of-duck/",
+   "manual": false,
    "lat": 52.125967,
    "lon": -106.671557,
    "dishes": [
@@ -1476,6 +1495,7 @@
    "website": "http://www.yiphongsdimsum.com/",
    "gmaps": "https://www.google.com/maps?cid=11858092585345313460",
    "source_url": "https://saskatooneats.com/places/yip-hong-s-dim-sum-restaurant/",
+   "manual": false,
    "lat": 52.087,
    "lon": -106.626,
    "dishes": [
@@ -1545,6 +1565,7 @@
    "website": "https://dragonemperordimsum.ca/",
    "gmaps": "https://www.google.com/maps?cid=6537901488482999720",
    "source_url": "https://saskatooneats.com/places/dragon-emperor-dim-sum/",
+   "manual": false,
    "lat": 52.128013,
    "lon": -106.683321,
    "dishes": [
@@ -1619,6 +1640,7 @@
    "website": "https://happylambhotpotca.com/",
    "gmaps": "https://www.google.com/maps?cid=15157412612133116238",
    "source_url": "https://saskatooneats.com/places/happy-lamb-hot-pot/",
+   "manual": false,
    "lat": 52.147,
    "lon": -106.622,
    "dishes": [
@@ -1693,6 +1715,7 @@
    "website": "http://delighttianyuege.com/",
    "gmaps": "https://www.google.com/maps?cid=18404460563963616256",
    "source_url": "https://saskatooneats.com/places/delight-chinese-cuisine/",
+   "manual": false,
    "lat": 52.085,
    "lon": -106.648,
    "dishes": [
@@ -1795,6 +1818,7 @@
    "website": "https://sushiraku.ca/",
    "gmaps": "https://www.google.com/maps?cid=3231608241656448000",
    "source_url": "https://saskatooneats.com/places/sushi-raku/",
+   "manual": false,
    "lat": 52.126437,
    "lon": -106.670635,
    "dishes": [
@@ -1890,6 +1914,7 @@
    "website": "http://japabowl.com/",
    "gmaps": "https://www.google.com/maps?cid=17283580221319157339",
    "source_url": "https://saskatooneats.com/places/cafe-japa-bowl/",
+   "manual": false,
    "lat": 52.11719,
    "lon": -106.656439,
    "dishes": [
@@ -1964,6 +1989,7 @@
    "website": "https://oomorijapan.com/",
    "gmaps": "https://www.google.com/maps?cid=9575073756137785326",
    "source_url": "https://saskatooneats.com/places/oomori-japanese-kitchen/",
+   "manual": false,
    "lat": 52.113998,
    "lon": -106.616757,
    "dishes": [
@@ -2066,6 +2092,7 @@
    "website": "http://www.octoberasiancuisine.com/",
    "gmaps": "https://www.google.com/maps?cid=1517544740057701311",
    "source_url": "https://saskatooneats.com/places/october-authentic-asian-cuisine/",
+   "manual": false,
    "lat": 52.094937,
    "lon": -106.614551,
    "dishes": [
@@ -2135,6 +2162,7 @@
    "website": "http://riceboxca.com/",
    "gmaps": "https://www.google.com/maps?cid=4025710346861842463",
    "source_url": "https://saskatooneats.com/places/rice-box/",
+   "manual": false,
    "lat": 52.114705,
    "lon": -106.656757,
    "dishes": [
@@ -2237,6 +2265,7 @@
    "website": "https://www.instagram.com/moto_japanese_kitchen/",
    "gmaps": "https://www.google.com/maps?cid=13838920399941841315",
    "source_url": "https://saskatooneats.com/places/moto-korean-japanese-kitchen-bar/",
+   "manual": false,
    "lat": 52.126152,
    "lon": -106.674278,
    "dishes": [
@@ -2306,6 +2335,7 @@
    "website": "http://orenobbq.com/",
    "gmaps": "https://www.google.com/maps?cid=14750659984494025521",
    "source_url": "https://saskatooneats.com/places/oreno-korean-bbq-hot-pot-and-sushi/",
+   "manual": false,
    "lat": 52.114705,
    "lon": -106.656757,
    "dishes": [
@@ -2380,6 +2410,7 @@
    "website": "http://heyfriedchicken.com/",
    "gmaps": "https://www.google.com/maps?cid=3298691689400099754",
    "source_url": "https://saskatooneats.com/places/hey-fried-chicken/",
+   "manual": false,
    "lat": 52.150929,
    "lon": -106.567849,
    "dishes": [
@@ -2469,6 +2500,7 @@
    "website": "https://gimbap2go.ca/",
    "gmaps": "https://www.google.com/maps?cid=16845500719842285682",
    "source_url": "https://saskatooneats.com/places/gimbap2go/",
+   "manual": false,
    "lat": 52.084877,
    "lon": -106.642165,
    "dishes": [
@@ -2543,6 +2575,7 @@
    "website": "http://www.dianeskitchen.ca/",
    "gmaps": "https://www.google.com/maps?cid=3761324694235589149",
    "source_url": "https://saskatooneats.com/places/diane-s-kitchen/",
+   "manual": false,
    "lat": 52.114505,
    "lon": -106.693717,
    "dishes": [
@@ -2636,6 +2669,7 @@
    "website": "http://www.goldenpagoda.ca/",
    "gmaps": "https://www.google.com/maps?cid=1754789254254123287",
    "source_url": "https://saskatooneats.com/places/golden-pagoda-burmese-asian-restaurant/",
+   "manual": false,
    "lat": 52.131802,
    "lon": -106.660767,
    "dishes": [
@@ -2731,6 +2765,7 @@
    "website": "https://www.keoskitchen.ca/",
    "gmaps": "https://www.google.com/maps?cid=13503966955215671145",
    "source_url": "https://saskatooneats.com/places/keo-s-kitchen/",
+   "manual": false,
    "lat": 52.107904,
    "lon": -106.657145,
    "dishes": [
@@ -2796,6 +2831,7 @@
    "website": "https://www.suluyxe.ca/",
    "gmaps": "https://www.google.com/maps?cid=5485507967505296972",
    "source_url": "https://saskatooneats.com/places/sulu-restaurant/",
+   "manual": false,
    "lat": 52.126334,
    "lon": -106.664929,
    "dishes": [
@@ -2866,6 +2902,7 @@
    "website": "https://www.seasonedfusion.ca/",
    "gmaps": "https://www.google.com/maps?cid=7194317898730245688",
    "source_url": "https://saskatooneats.com/places/seasoned/",
+   "manual": false,
    "lat": 52.127344,
    "lon": -106.665426,
    "dishes": [
@@ -2955,6 +2992,7 @@
    "website": "http://oddcouple.ca/",
    "gmaps": "https://www.google.com/maps?cid=18412287042655089793",
    "source_url": "https://saskatooneats.com/places/odd-couple-restaurant/",
+   "manual": false,
    "lat": 52.126387,
    "lon": -106.67279,
    "dishes": [
@@ -3030,6 +3068,7 @@
    "website": null,
    "gmaps": "https://www.google.com/maps?cid=17367718248072791226",
    "source_url": "https://saskatooneats.com/places/go-for-sushi-buffet/",
+   "manual": false,
    "lat": 52.114852,
    "lon": -106.623876,
    "dishes": [
@@ -3098,6 +3137,7 @@
    "website": "http://asiabuffet.ca/",
    "gmaps": "https://www.google.com/maps?cid=14298856355902568553",
    "source_url": "https://saskatooneats.com/places/best-asia-buffet/",
+   "manual": false,
    "lat": 52.15713,
    "lon": -106.664046,
    "dishes": [
@@ -3172,6 +3212,7 @@
    "website": "http://www.loqui.ca/",
    "gmaps": "https://www.google.com/maps?cid=1947047652001154267",
    "source_url": "https://saskatooneats.com/places/loqui/",
+   "manual": false,
    "lat": 52.126953,
    "lon": -106.673468,
    "dishes": [
@@ -3247,6 +3288,7 @@
    "website": null,
    "gmaps": "https://www.google.com/maps?cid=9363902668129582355",
    "source_url": "https://saskatooneats.com/places/hey-mala-town-hot-pot-and-fried-chicken/",
+   "manual": false,
    "lat": 52.116,
    "lon": -106.624,
    "dishes": [
@@ -3322,6 +3364,7 @@
    "website": "http://totcafeyxe.square.site/",
    "gmaps": "https://www.google.com/maps?cid=6762588656851715197",
    "source_url": "https://saskatooneats.com/places/tot-cafe/",
+   "manual": false,
    "lat": 52.08448,
    "lon": -106.644897,
    "dishes": [
@@ -3396,6 +3439,7 @@
    "website": "https://www.waves-pokebar.com/",
    "gmaps": "https://www.google.com/maps?cid=13205904617241452644",
    "source_url": "https://saskatooneats.com/places/waves-poke-press/",
+   "manual": false,
    "lat": 52.085,
    "lon": -106.621,
    "dishes": [
@@ -3471,6 +3515,7 @@
    "website": "https://www.noodlebox.ca/saskatchewan",
    "gmaps": "https://www.google.com/maps?cid=7902200559821804556",
    "source_url": "https://saskatooneats.com/places/noodlebox/",
+   "manual": false,
    "lat": 52.092164,
    "lon": -106.534511,
    "dishes": [
@@ -3485,6 +3530,456 @@
     },
     "es": {
      "notes": "Fideos al wok panasiáticos en caja, con picante a elegir (Rosewood); rápido y barato."
+    }
+   }
+  },
+  {
+   "id": "jeju",
+   "name": "Jeju Korean BBQ Restaurant",
+   "cuisine": "korean",
+   "tier": 2,
+   "tier_est": true,
+   "rating": 4.2,
+   "reviews": 644,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "1527A Idylwyld Dr N, Saskatoon, SK S7L 1A9",
+   "phone": "(306) 955-1919",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=6878229272980194148",
+   "source_url": "https://saskatooneats.com/places/jeju-korean-bbq-restaurant/",
+   "manual": false,
+   "lat": 52.15,
+   "lon": -106.671,
+   "dishes": [
+    "pork belly BBQ",
+    "bulgogi mushroom hot pot",
+    "pork bone soup",
+    "stone-pot bibimbap"
+   ],
+   "notes": "Koreai grill és levesek nagy adagokban (Idylwyld Dr N); a helyiek a bibimbapot is ajánlják.",
+   "tr": {
+    "en": {
+     "notes": "Korean BBQ and soups in big portions (Idylwyld Dr N); locals recommend the bibimbap too."
+    },
+    "es": {
+     "notes": "Barbacoa coreana y sopas en raciones grandes (Idylwyld Dr N); los vecinos también recomiendan el bibimbap."
+    }
+   }
+  },
+  {
+   "id": "kochicken",
+   "name": "Ko Chicken + Ramen",
+   "cuisine": "korean",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.2,
+   "reviews": 331,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "3207 Preston Ave S #10, Saskatoon, SK S7T 0Y4",
+   "phone": "(306) 979-8866",
+   "website": "https://www.ko-ramenbar.com/",
+   "gmaps": "https://www.google.com/maps?cid=8343683270965908930",
+   "source_url": "https://saskatooneats.com/places/ko-chicken-ramen/",
+   "manual": false,
+   "lat": 52.085,
+   "lon": -106.622,
+   "dishes": [
+    "Korean fried chicken",
+    "ramen",
+    "bang bang chicken bao"
+   ],
+   "notes": "Koreai sült csirke, ramen és bao egy helyen (Stonebridge).",
+   "tr": {
+    "en": {
+     "notes": "Korean fried chicken, ramen and bao under one roof (Stonebridge)."
+    },
+    "es": {
+     "notes": "Pollo frito coreano, ramen y bao en un mismo lugar (Stonebridge)."
+    }
+   }
+  },
+  {
+   "id": "bibim",
+   "name": "Bibim YXE",
+   "cuisine": "korean",
+   "tier": 1,
+   "tier_est": true,
+   "rating": null,
+   "reviews": 0,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "330 Silverwood Rd, Saskatoon, SK",
+   "phone": null,
+   "website": "https://www.instagram.com/yxe.bibim/",
+   "gmaps": null,
+   "source_url": "https://www.instagram.com/yxe.bibim/",
+   "manual": true,
+   "lat": 52.180465,
+   "lon": -106.61888,
+   "dishes": [
+    "bibimbap",
+    "beef bulgogi rice bowl"
+   ],
+   "notes": "Rejtett gyöngyszem: egy kisbolt belsejében működő koreai konyha (Silverwood Heights). A helyi Facebook-csoportban a bibimbapot és a bulgogit dicsérik: bőséges adag, jó ár. Google-értékelés még nincs; a nyitvatartás az Instagramjuk szerint naponta 11–21.",
+   "tr": {
+    "en": {
+     "notes": "Hidden gem: a Korean kitchen inside a convenience store (Silverwood Heights). Locals on Facebook praise the bibimbap and bulgogi: big portions, fair prices. No Google rating yet; hours per their Instagram: daily 11 am–9 pm."
+    },
+    "es": {
+     "notes": "Joya escondida: cocina coreana dentro de una tienda de conveniencia (Silverwood Heights). En Facebook elogian el bibimbap y el bulgogi: raciones grandes y buen precio. Aún sin valoración de Google; horario según su Instagram: todos los días 11–21."
+    }
+   }
+  },
+  {
+   "id": "snowy",
+   "name": "Snowy Village (Pacific Ave)",
+   "cuisine": "korean",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.7,
+   "reviews": 73,
+   "hours": {
+    "mon": [
+     [
+      "09:30",
+      "20:30"
+     ]
+    ],
+    "tue": [
+     [
+      "09:30",
+      "20:30"
+     ]
+    ],
+    "wed": [
+     [
+      "09:30",
+      "20:30"
+     ]
+    ],
+    "thu": [
+     [
+      "09:30",
+      "20:30"
+     ]
+    ],
+    "fri": [
+     [
+      "09:30",
+      "20:30"
+     ]
+    ],
+    "sat": [
+     [
+      "09:30",
+      "20:30"
+     ]
+    ],
+    "sun": [
+     [
+      "09:30",
+      "20:30"
+     ]
+    ]
+   },
+   "address": "303 Pacific Ave, Saskatoon, SK S7K 1P2",
+   "phone": "(306) 952-1173",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=7470803137428167023",
+   "source_url": "https://saskatooneats.com/places/snowy-village-pacific-ave/",
+   "manual": false,
+   "lat": 52.132572,
+   "lon": -106.667672,
+   "dishes": [
+    "bingsu (shaved ice)",
+    "bibimbap",
+    "coconut buns"
+   ],
+   "notes": "Koreai desszertkávézó a belvárosban: bingsu (jégkása-desszert), de bibimbap is van.",
+   "tr": {
+    "en": {
+     "notes": "Korean dessert café downtown: bingsu (shaved ice), plus bibimbap."
+    },
+    "es": {
+     "notes": "Café de postres coreanos en el centro: bingsu (hielo raspado) y también bibimbap."
+    }
+   }
+  },
+  {
+   "id": "chitcha",
+   "name": "Chit Cha Bubble Tea & Korean Corn Dogs",
+   "cuisine": "korean",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.5,
+   "reviews": 289,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "210 Ave H North, Saskatoon, SK S7L 6B6",
+   "phone": "(306) 599-6868",
+   "website": "https://www.chitchaonline.com/",
+   "gmaps": "https://www.google.com/maps?cid=13107959909518748212",
+   "source_url": "https://saskatooneats.com/places/chit-cha-bubble-tea-and-korean-corn-dogs/",
+   "manual": false,
+   "lat": 52.131,
+   "lon": -106.681,
+   "dishes": [
+    "Korean corn dog",
+    "bubble tea",
+    "mango slush"
+   ],
+   "notes": "Koreai „corn dog” (rizstésztás virsli) és bubble tea – gyors nasi.",
+   "tr": {
+    "en": {
+     "notes": "Korean corn dogs and bubble tea – a quick snack."
+    },
+    "es": {
+     "notes": "Corn dogs coreanos y bubble tea: un tentempié rápido."
+    }
+   }
+  },
+  {
+   "id": "arirang",
+   "name": "Gong cha + Arirang Rice Hotdog",
+   "cuisine": "korean",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.3,
+   "reviews": 362,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "3270 Preston Ave S #20, Saskatoon, SK S7T 0Y3",
+   "phone": "(306) 952-3567",
+   "website": "https://www.instagram.com/gongchayxe/",
+   "gmaps": "https://www.google.com/maps?cid=4018436207995740978",
+   "source_url": "https://saskatooneats.com/places/gong-cha-bubble-tea-arirang-rice-hotdog/",
+   "manual": false,
+   "lat": 52.084,
+   "lon": -106.624,
+   "dishes": [
+    "Korean rice hot dog",
+    "croffle",
+    "bubble tea"
+   ],
+   "notes": "Koreai rizses hot dog, croffle és bubble tea (Stonebridge).",
+   "tr": {
+    "en": {
+     "notes": "Korean rice hot dogs, croffles and bubble tea (Stonebridge)."
+    },
+    "es": {
+     "notes": "Hot dogs coreanos de arroz, croffles y bubble tea (Stonebridge)."
     }
    }
   }

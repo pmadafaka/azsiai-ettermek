@@ -10,7 +10,7 @@ const UI = {
     all: "Mind", openNow: "🟢 Most nyitva", t1: "$ olcsó", t2: "$$ közepes", t3: "$$$ igényes",
     cu: { viet: "Vietnámi", chinese: "Kínai", japanese: "Japán", korean: "Koreai", sea: "Thai / burmai", fusion: "Fúziós", buffet: "Büfé" },
     sortBy: "Rendezés", s_score: "értékelés", s_tier: "ár", s_name: "név", s_open: "nyitva",
-    reviews: (n) => `${n.toLocaleString("hu-HU")} értékelés`,
+    reviews: (n) => `${n.toLocaleString("hu-HU")} értékelés`, noRating: "még nincs Google-értékelés",
     tierEst: "becsült árszint", tierG: "Google árszint",
     tierText: { 1: "kb. $12–20/fő", 2: "kb. $20–35/fő", 3: "kb. $35–60/fő" },
     open: (c) => `🟢 Most nyitva · zár ${kor(c)}`, closed: (o, w) => `🔴 Zárva · nyit ${w ? w + " " : ""}${kor(o)}`,
@@ -30,7 +30,7 @@ const UI = {
     all: "All", openNow: "🟢 Open now", t1: "$ cheap", t2: "$$ mid-range", t3: "$$$ upscale",
     cu: { viet: "Vietnamese", chinese: "Chinese", japanese: "Japanese", korean: "Korean", sea: "Thai / Burmese", fusion: "Fusion", buffet: "Buffet" },
     sortBy: "Sort by", s_score: "rating", s_tier: "price", s_name: "name", s_open: "open",
-    reviews: (n) => `${n.toLocaleString("en-CA")} reviews`,
+    reviews: (n) => `${n.toLocaleString("en-CA")} reviews`, noRating: "no Google rating yet",
     tierEst: "estimated price level", tierG: "Google price level",
     tierText: { 1: "approx. $12–20/person", 2: "approx. $20–35/person", 3: "approx. $35–60/person" },
     open: (c) => `🟢 Open now · closes ${c}`, closed: (o, w) => `🔴 Closed · opens ${w ? w + " " : ""}${o}`,
@@ -50,7 +50,7 @@ const UI = {
     all: "Todo", openNow: "🟢 Abierto ahora", t1: "$ barato", t2: "$$ medio", t3: "$$$ elegante",
     cu: { viet: "Vietnamita", chinese: "China", japanese: "Japonesa", korean: "Coreana", sea: "Tailandesa / birmana", fusion: "Fusión", buffet: "Bufé" },
     sortBy: "Ordenar por", s_score: "valoración", s_tier: "precio", s_name: "nombre", s_open: "abierto",
-    reviews: (n) => `${n.toLocaleString("es-ES")} reseñas`,
+    reviews: (n) => `${n.toLocaleString("es-ES")} reseñas`, noRating: "aún sin valoración de Google",
     tierEst: "nivel de precio estimado", tierG: "nivel de precio de Google",
     tierText: { 1: "aprox. $12–20/persona", 2: "aprox. $20–35/persona", 3: "aprox. $35–60/persona" },
     open: (c) => `🟢 Abierto ahora · cierra ${alas(c)}`, closed: (o, w) => `🔴 Cerrado · abre ${w ? w + " " : ""}${alas(o)}`,
@@ -129,8 +129,12 @@ function appleUrl(it) { return `https://maps.apple.com/?q=${encodeURIComponent(i
 const tel = (p) => "tel:" + String(p).replace(/\D/g, "");
 
 /* rating weighted by review count (a 4.7 from 900 beats a 5.0 from 12) */
-function score(it) { const m = 150, C = 4.3; return (it.reviews / (it.reviews + m)) * it.rating + (m / (it.reviews + m)) * C; }
+function score(it) { const m = 150, C = 4.3; if (it.rating == null) return C - 0.05; return (it.reviews / (it.reviews + m)) * it.rating + (m / (it.reviews + m)) * C; }
 const dollars = (n) => "$".repeat(n);
+function stars(it) {
+  const L = t();
+  return it.rating == null ? `<span class="muted">${L.noRating}</span>` : `<b>⭐ ${it.rating.toFixed(1)}</b> · ${L.reviews(it.reviews)}`;
+}
 
 function card(it) {
   const L = t();
@@ -143,7 +147,7 @@ function card(it) {
       <span class="tier" title="${it.tier_est ? L.tierEst : L.tierG}">${dollars(it.tier)}${it.tier_est ? "<sup>≈</sup>" : ""}</span>
     </div>
     <h2>${esc(it.name)}</h2>
-    <p class="rating"><b>⭐ ${it.rating.toFixed(1)}</b> · ${L.reviews(it.reviews)} · <span class="muted">${L.tierText[it.tier]}</span></p>
+    <p class="rating">${stars(it)} · <span class="muted">${L.tierText[it.tier]}</span></p>
     ${statusBadge(it)}
     <p class="dishes"><b>${L.dishes}</b>${esc(it.dishes.join(", "))}</p>
     <p class="note">${esc(tx(it, "notes"))}</p>
@@ -184,7 +188,7 @@ function render() {
 
 function popup(it) {
   const L = t(), s = status(it);
-  return `<b>${esc(it.name)}</b><br>${PIN[it.cuisine]} ${L.cu[it.cuisine]} · ${dollars(it.tier)} · ⭐ ${it.rating.toFixed(1)}<br>
+  return `<b>${esc(it.name)}</b><br>${PIN[it.cuisine]} ${L.cu[it.cuisine]} · ${dollars(it.tier)}${it.rating == null ? "" : ` · ⭐ ${it.rating.toFixed(1)}`}<br>
     ${s.open ? L.open(fmtTime(s.closes)) : L.closedLong}<br>
     <a href="${googleUrl(it)}" target="_blank" rel="noopener">Google Maps</a> ·
     <a href="${appleUrl(it)}" target="_blank" rel="noopener">${L.appleMaps}</a>`;
