@@ -6295,6 +6295,538 @@
      "notes": "Mandi árabe (arroz especiado con carne asada), 100 % halal (Silverwood Heights, junto a una tienda); abierto hasta medianoche todos los días."
     }
    }
+  },
+  {
+   "id": "mandarin",
+   "name": "Mandarin Restaurant",
+   "cuisine": "chinese",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.3,
+   "reviews": 591,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "wed": [],
+    "thu": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ]
+   },
+   "address": "245 20th St W, Saskatoon, SK S7M 0W9",
+   "phone": "(306) 244-1818",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=15424816499588344379",
+   "source_url": "https://saskatooneats.com/places/mandarin-restaurant/",
+   "manual": false,
+   "lat": 52.12599,
+   "lon": -106.6733,
+   "dishes": [
+    "dim sum",
+    "sticky rice",
+    "Peking duck",
+    "steamed beef balls"
+   ],
+   "notes": "Régi kantoni étterem dim summal (Riversdale, 20th St W); hétvégén reggel 10-től.",
+   "tr": {
+    "en": {
+     "notes": "Long-standing Cantonese restaurant with dim sum (Riversdale, 20th St W); from 10 am on weekends."
+    },
+    "es": {
+     "notes": "Restaurante cantonés de toda la vida con dim sum (Riversdale, 20th St W); desde las 10:00 el fin de semana."
+    }
+   }
+  },
+  {
+   "id": "fongs",
+   "name": "Fong's Kitchen",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.5,
+   "reviews": 174,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "2750 Faithfull Ave, Saskatoon, SK S7K 6L7",
+   "phone": "(306) 382-6464",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=2949133985484335918",
+   "source_url": "https://saskatooneats.com/places/fong-s-kitchen/",
+   "manual": false,
+   "lat": 52.172313,
+   "lon": -106.664224,
+   "dishes": [
+    "wonton soup",
+    "ginger beef",
+    "noodle bowl",
+    "pad thai"
+   ],
+   "notes": "Családi kínai–vietnámi konyha nagy adagokkal (északi ipari negyed). Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Family-run Chinese–Vietnamese kitchen with big portions (north industrial). Closed Sundays."
+    },
+    "es": {
+     "notes": "Cocina china y vietnamita familiar con raciones grandes (zona industrial norte). Cerrado los domingos."
+    }
+   }
+  },
+  {
+   "id": "mountroyal",
+   "name": "Mount Royal Restaurant",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.3,
+   "reviews": 172,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "08:30",
+      "19:30"
+     ]
+    ],
+    "wed": [
+     [
+      "08:30",
+      "19:30"
+     ]
+    ],
+    "thu": [
+     [
+      "08:30",
+      "19:30"
+     ]
+    ],
+    "fri": [
+     [
+      "08:30",
+      "19:30"
+     ]
+    ],
+    "sat": [
+     [
+      "08:30",
+      "19:30"
+     ]
+    ],
+    "sun": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ]
+   },
+   "address": "1605 29th St W, Saskatoon, SK S7L 0N6",
+   "phone": "(306) 384-6155",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=933481338332486672",
+   "source_url": "https://saskatooneats.com/places/mount-royal-restaurant/",
+   "manual": false,
+   "lat": 52.137,
+   "lon": -106.695,
+   "dishes": [
+    "Szechuan beef",
+    "ginger beef",
+    "chow mein",
+    "egg rolls"
+   ],
+   "notes": "Klasszikus kanadai-kínai környékbeli étterem (Mount Royal); a helyiek a szecsuáni marhát ajánlják. Csak készpénz! Hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Classic Canadian-Chinese neighbourhood spot (Mount Royal); locals recommend the Szechuan beef. Cash only! Closed Mondays."
+    },
+    "es": {
+     "notes": "Clásico chino-canadiense de barrio (Mount Royal); recomiendan la ternera Szechuan. ¡Solo efectivo! Cerrado los lunes."
+    }
+   }
+  },
+  {
+   "id": "warmanwok",
+   "name": "Warman Wok",
+   "cuisine": "chinese",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.4,
+   "reviews": 262,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "11:30",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "104 5 Ave S, Warman, SK",
+   "phone": "(306) 955-3688",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=18421877643711597798",
+   "source_url": "https://saskatooneats.com/places/warman-wok/",
+   "manual": false,
+   "lat": 52.318,
+   "lon": -106.577,
+   "dishes": [
+    "ginger beef",
+    "noodle bowls",
+    "chicken balls",
+    "spring rolls"
+   ],
+   "notes": "Kanadai-kínai klasszikusok Warmanben, bőséges adagok; csak vacsora (16–21), hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Canadian-Chinese classics in Warman, generous portions; dinner only (4–9 pm), closed Mondays."
+    },
+    "es": {
+     "notes": "Clásicos chino-canadienses en Warman, raciones generosas; solo cenas (16–21), cerrado los lunes."
+    }
+   }
+  },
+  {
+   "id": "gomeet",
+   "name": "Go Meet Hot Pot 遇见火锅小馆",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.8,
+   "reviews": 56,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "17:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "17:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "17:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "17:30",
+      "21:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "17:30",
+      "21:30"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "419 Willowgrove Square #108, Saskatoon, SK S7W 8A8",
+   "phone": "(639) 525-8181",
+   "website": "https://www.facebook.com/gomeethotpot",
+   "gmaps": "https://www.google.com/maps?cid=14632257855607593201",
+   "source_url": "https://saskatooneats.com/places/go-meet-hot-pot/",
+   "manual": false,
+   "lat": 52.148403,
+   "lon": -106.5567,
+   "dishes": [
+    "spicy hot pot",
+    "halal mutton",
+    "tofu"
+   ],
+   "notes": "Kis, családias hot pot hely halal báránnyal (Willowgrove), 4.8 csillag. Hétfőn és vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Small, cosy hot pot spot with halal mutton (Willowgrove), 4.8 stars. Closed Mon & Sun."
+    },
+    "es": {
+     "notes": "Pequeño y acogedor local de hot pot con cordero halal (Willowgrove), 4,8 estrellas. Cierra lunes y domingo."
+    }
+   }
+  },
+  {
+   "id": "lehotpot",
+   "name": "Le Hot Pot Buffet",
+   "cuisine": "buffet",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.5,
+   "reviews": 237,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ],
+    "tue": [
+     [
+      "16:00",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ]
+   },
+   "address": "1844 McOrmond Dr #150, Saskatoon, SK S7S 0A5",
+   "phone": "(639) 399-7999",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=7441213166507116637",
+   "source_url": "https://saskatooneats.com/places/le-hot-pot-buffet-restaurant/",
+   "manual": false,
+   "lat": 52.14912,
+   "lon": -106.569194,
+   "dishes": [
+    "all-you-can-eat hot pot",
+    "individual pots",
+    "lamb",
+    "tom yum broth"
+   ],
+   "notes": "„Amennyit csak bírsz” hot pot, egyéni edényekkel (University Heights); este 11-ig nyitva.",
+   "tr": {
+    "en": {
+     "notes": "All-you-can-eat hot pot with individual pots (University Heights); open till 11 pm."
+    },
+    "es": {
+     "notes": "Hot pot a voluntad con ollas individuales (University Heights); abierto hasta las 23:00."
+    }
+   }
+  },
+  {
+   "id": "teabun",
+   "name": "Tea & Bun House",
+   "cuisine": "chinese",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 5.0,
+   "reviews": 169,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:30",
+      "18:00"
+     ]
+    ],
+    "sun": []
+   },
+   "address": "234 Primrose Dr unit 13B, Saskatoon, SK S7K 6Y6",
+   "phone": "(306) 974-1688",
+   "website": "http://www.teanbunhouse.ca/",
+   "gmaps": "https://www.google.com/maps?cid=16441608232329452681",
+   "source_url": "https://saskatooneats.com/places/tea-and-bun-house-icecream-bubbletea-taiwanese-bakery/",
+   "manual": false,
+   "lat": 52.172,
+   "lon": -106.634,
+   "dishes": [
+    "melon bun",
+    "coconut bun",
+    "honey spiced cheese stick",
+    "brown sugar milk tea"
+   ],
+   "notes": "Tajvani pékség, bubble tea és fagyi (Primrose Dr); 5.0 csillag, ingyen kóstoló. Vasárnap zárva.",
+   "tr": {
+    "en": {
+     "notes": "Taiwanese bakery, bubble tea and ice cream (Primrose Dr); 5.0 stars, free samples. Closed Sundays."
+    },
+    "es": {
+     "notes": "Panadería taiwanesa, bubble tea y helado (Primrose Dr); 5,0 estrellas, muestras gratis. Cerrado los domingos."
+    }
+   }
   }
  ]
 }
