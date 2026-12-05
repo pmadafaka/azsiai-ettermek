@@ -4280,6 +4280,1123 @@
      "notes": "Sushi familiar y amable en Warman (a unos 20 min de Saskatoon); ingredientes frescos y buenos precios."
     }
    }
+  },
+  {
+   "id": "alskitchen",
+   "name": "Al's Kitchen",
+   "cuisine": "filipino",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.3,
+   "reviews": 158,
+   "hours": {
+    "mon": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "tue": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "wed": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "thu": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "fri": [
+     [
+      "09:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ]
+   },
+   "address": "924A Northumberland Ave, Saskatoon, SK S7L 3W8",
+   "phone": "(306) 242-8882",
+   "website": "https://alskitchen.net/",
+   "gmaps": "https://www.google.com/maps?cid=13320954629683835619",
+   "source_url": "https://saskatooneats.com/places/al-s-kitchen/",
+   "manual": false,
+   "lat": 52.13977,
+   "lon": -106.716829,
+   "dishes": [
+    "lechon kawali",
+    "tapsilog",
+    "sisig rice",
+    "halo-halo"
+   ],
+   "notes": "Családi „turo-turo” (mutogatós pultos) filippínó konyha (Massey Place); bőséges, olcsó adagok, hétvégén élő zene és karaoke.",
+   "tr": {
+    "en": {
+     "notes": "Family-run turo-turo (point-and-pick) Filipino kitchen (Massey Place); big, cheap portions, live music and karaoke on weekends."
+    },
+    "es": {
+     "notes": "Cocina filipina familiar estilo turo-turo (señalas y eliges) en Massey Place; raciones grandes y baratas, música en vivo y karaoke el fin de semana."
+    }
+   }
+  },
+  {
+   "id": "katmu",
+   "name": "Katmu Family Restaurant",
+   "cuisine": "filipino",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.3,
+   "reviews": 154,
+   "hours": {
+    "mon": [],
+    "tue": [],
+    "wed": [],
+    "thu": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ]
+   },
+   "address": "1002 22 St W, Saskatoon, SK S7M 0S3",
+   "phone": "(306) 979-5678",
+   "website": "http://www.katmuresto.com/",
+   "gmaps": "https://www.google.com/maps?cid=17798062708520410801",
+   "source_url": "https://saskatooneats.com/places/katmu-family-restaurant/",
+   "manual": false,
+   "lat": 52.13,
+   "lon": -106.685,
+   "dishes": [
+    "sizzling sisig",
+    "lechon bagnet",
+    "kare-kare",
+    "pancit"
+   ],
+   "notes": "Hagyományos filippínó ételek (Riversdale); a sizzling sisiget és a lechon bagnetet dicsérik. Hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Traditional Filipino dishes (Riversdale); the sizzling sisig and lechon bagnet are favourites. Closed Mondays."
+    },
+    "es": {
+     "notes": "Platos filipinos tradicionales (Riversdale); destacan el sisig y el lechon bagnet. Cerrado los lunes."
+    }
+   }
+  },
+  {
+   "id": "flors",
+   "name": "Flor's Filipino Specialty",
+   "cuisine": "filipino",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.6,
+   "reviews": 86,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "19:00"
+     ]
+    ]
+   },
+   "address": "1017A 22 St W, Saskatoon, SK S7M 0S2",
+   "phone": "(306) 952-3314",
+   "website": "https://www.facebook.com/florapadua09/",
+   "gmaps": "https://www.google.com/maps?cid=15004063760328685747",
+   "source_url": "https://saskatooneats.com/places/flor-s-filipino-specialty-catering-services/",
+   "manual": false,
+   "lat": 52.129,
+   "lon": -106.685,
+   "dishes": [
+    "Filipino BBQ skewers",
+    "pancit",
+    "lumpia"
+   ],
+   "notes": "Filippínó grill és büfé bőséges adagokkal, karaokéval (22nd St W). Hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Filipino BBQ and buffet with generous portions and karaoke (22nd St W). Closed Mondays."
+    },
+    "es": {
+     "notes": "Barbacoa y bufé filipino con raciones generosas y karaoke (22nd St W). Cerrado los lunes."
+    }
+   }
+  },
+  {
+   "id": "cesars",
+   "name": "Cesar's Cakes & Café",
+   "cuisine": "filipino",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.3,
+   "reviews": 124,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "09:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "09:00",
+      "20:00"
+     ]
+    ],
+    "thu": [
+     [
+      "09:00",
+      "20:00"
+     ]
+    ],
+    "fri": [
+     [
+      "09:00",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:00",
+      "20:00"
+     ]
+    ],
+    "sun": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   "address": "3000 Diefenbaker Dr #11, Saskatoon, SK S7L 7K2",
+   "phone": "(306) 244-1188",
+   "website": "http://cesarsbakery.square.site/",
+   "gmaps": "https://www.google.com/maps?cid=10275844326499572380",
+   "source_url": "https://saskatooneats.com/places/cesar-s-cakes-and-cafe/",
+   "manual": false,
+   "lat": 52.130743,
+   "lon": -106.727234,
+   "dishes": [
+    "ube cake",
+    "pandesal",
+    "adobo bread",
+    "sisig"
+   ],
+   "notes": "Filippínó pékség és kávézó (Confederation): ube-torta, pandesal, mellé sisig. Hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Filipino bakery-café (Confederation): ube cake and pandesal, plus sisig. Closed Mondays."
+    },
+    "es": {
+     "notes": "Panadería-café filipina (Confederation): tarta de ube y pandesal, además de sisig. Cerrado los lunes."
+    }
+   }
+  },
+  {
+   "id": "eckos",
+   "name": "Ecko's Lechon",
+   "cuisine": "filipino",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.7,
+   "reviews": 12,
+   "hours": {
+    "mon": [],
+    "tue": [],
+    "wed": [],
+    "thu": [],
+    "fri": [],
+    "sat": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ]
+   },
+   "address": "1017a 22 St W, Saskatoon, SK S7M 0S2",
+   "phone": "(306) 880-0155",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=3235095901180258593",
+   "source_url": "https://saskatooneats.com/places/ecko-s-lechon/",
+   "manual": false,
+   "lat": 52.129,
+   "lon": -106.685,
+   "dishes": [
+    "lechon",
+    "siomai",
+    "calamansi juice"
+   ],
+   "notes": "Lechon (egészben sült malac) specialista, ugyanabban az épületben, mint a Flor's; még kevés értékelés. Hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Lechon (whole roast pig) specialist in the same building as Flor's; few reviews so far. Closed Mondays."
+    },
+    "es": {
+     "notes": "Especialista en lechón (cerdo asado entero), en el mismo edificio que Flor's; aún pocas reseñas. Cerrado los lunes."
+    }
+   }
+  },
+  {
+   "id": "guruji",
+   "name": "Guruji Restaurant",
+   "cuisine": "southasian",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.9,
+   "reviews": 495,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "19:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "19:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "19:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "19:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "19:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "19:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "19:00"
+     ]
+    ]
+   },
+   "address": "Market Mall food court, 2325 Preston Ave S, Saskatoon, SK S7J 2G2",
+   "phone": "(639) 525-3700",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=18097085496874046429",
+   "source_url": "https://saskatooneats.com/places/guruji-restaurant/",
+   "manual": false,
+   "lat": 52.102,
+   "lon": -106.62,
+   "dishes": [
+    "chole bhature",
+    "kachori",
+    "litti chokha",
+    "momos"
+   ],
+   "notes": "Észak-indiai utcai ételek a Market Mall ételudvarában; 4.9 csillag, nagyon olcsó.",
+   "tr": {
+    "en": {
+     "notes": "North Indian street food in the Market Mall food court; 4.9 stars and very cheap."
+    },
+    "es": {
+     "notes": "Comida callejera del norte de la India en el patio de comidas del Market Mall; 4,9 estrellas y muy barato."
+    }
+   }
+  },
+  {
+   "id": "samway",
+   "name": "Samway Grill",
+   "cuisine": "southasian",
+   "tier": 2,
+   "tier_est": true,
+   "rating": 4.8,
+   "reviews": 881,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "address": "2100 8 St E Ste 101, Saskatoon, SK S7H 0Z8",
+   "phone": "(306) 954-5100",
+   "website": "https://samwaygrill.com/",
+   "gmaps": "https://www.google.com/maps?cid=17527803970420069854",
+   "source_url": "https://saskatooneats.com/places/samway-grill-the-best-indian-restaurant/",
+   "manual": false,
+   "lat": 52.114,
+   "lon": -106.623,
+   "dishes": [
+    "paneer tikka masala",
+    "lamb biryani",
+    "garlic naan",
+    "samosa chaat"
+   ],
+   "notes": "Az egyik legjobbra értékelt indiai étterem (8th St E); klasszikus curryk és biryani.",
+   "tr": {
+    "en": {
+     "notes": "One of the top-rated Indian restaurants (8th St E); classic curries and biryani."
+    },
+    "es": {
+     "notes": "Uno de los indios mejor valorados (8th St E); currys clásicos y biryani."
+    }
+   }
+  },
+  {
+   "id": "daindia",
+   "name": "Da India Curry House",
+   "cuisine": "southasian",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.7,
+   "reviews": 2393,
+   "hours": {
+    "mon": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "thu": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ]
+   },
+   "address": "2950 McClocklin Rd, Saskatoon, SK S7R 0A1",
+   "phone": "(306) 343-3424",
+   "website": "https://daindiacurryhouse.com/saskatoon/",
+   "gmaps": "https://www.google.com/maps?cid=9905532777721590269",
+   "source_url": "https://saskatooneats.com/places/da-india-curry-house/",
+   "manual": false,
+   "lat": 52.15211,
+   "lon": -106.716089,
+   "dishes": [
+    "masala dosa",
+    "methi malai paneer",
+    "tandoori momos",
+    "Maharaja platter"
+   ],
+   "notes": "A város legtöbbet értékelt indiai étterme (2400+ értékelés, Kensington); hétvégén hajnali 1-ig nyitva.",
+   "tr": {
+    "en": {
+     "notes": "The city's most-reviewed Indian restaurant (2,400+ reviews, Kensington); open till 1 am on weekends."
+    },
+    "es": {
+     "notes": "El indio con más reseñas de la ciudad (más de 2.400, Kensington); abierto hasta la 1:00 el fin de semana."
+    }
+   }
+  },
+  {
+   "id": "darbar",
+   "name": "Darbar Restaurant",
+   "cuisine": "southasian",
+   "tier": 2,
+   "tier_est": true,
+   "rating": 4.7,
+   "reviews": 279,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "wed": [],
+    "thu": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "address": "152 2 Ave S, Saskatoon, SK S7K 1K5",
+   "phone": "(306) 954-0066",
+   "website": "https://darbar.ca/",
+   "gmaps": "https://www.google.com/maps?cid=4131677990929374142",
+   "source_url": "https://saskatooneats.com/places/darbar-restaurant-saskatoon/",
+   "manual": false,
+   "lat": 52.128,
+   "lon": -106.664,
+   "dishes": [
+    "shahi paneer platter",
+    "chole bhature",
+    "dal makhani",
+    "Indo-Chinese noodles"
+   ],
+   "notes": "Belvárosi indiai étterem, indiai-kínai fogásokkal is (2nd Ave S).",
+   "tr": {
+    "en": {
+     "notes": "Downtown Indian restaurant with Indo-Chinese dishes too (2nd Ave S)."
+    },
+    "es": {
+     "notes": "Indio en el centro, también con platos indochinos (2nd Ave S)."
+    }
+   }
+  },
+  {
+   "id": "dynamicduo",
+   "name": "Dynamic Duo House of Naan & Curry",
+   "cuisine": "southasian",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.7,
+   "reviews": 339,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "wed": [],
+    "thu": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "1508 Idylwyld Dr N, Saskatoon, SK S7L 1B1",
+   "phone": "(306) 244-0091",
+   "website": "http://dynamicduosask.com/",
+   "gmaps": "https://www.google.com/maps?cid=666733588698603487",
+   "source_url": "https://saskatooneats.com/places/dynamic-duo-house-of-naan-and-curry/",
+   "manual": false,
+   "lat": 52.152722,
+   "lon": -106.670308,
+   "dishes": [
+    "chole kulche",
+    "dal makhani",
+    "shahi paneer",
+    "samosa chaat"
+   ],
+   "notes": "Pandzsábi házikoszt jó áron (Idylwyld Dr N).",
+   "tr": {
+    "en": {
+     "notes": "Punjabi home-style cooking at good prices (Idylwyld Dr N)."
+    },
+    "es": {
+     "notes": "Cocina casera punjabí a buen precio (Idylwyld Dr N)."
+    }
+   }
+  },
+  {
+   "id": "eggholic",
+   "name": "Eggholic – Indian Street Food",
+   "cuisine": "southasian",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.6,
+   "reviews": 740,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ]
+   },
+   "address": "1036 Louise Ave, Saskatoon, SK S7H 2P6",
+   "phone": "(306) 974-3446",
+   "website": "https://eggholic.ca/",
+   "gmaps": "https://www.google.com/maps?cid=1303756857075382823",
+   "source_url": "https://saskatooneats.com/places/eggholic-indian-street-food/",
+   "manual": false,
+   "lat": 52.115394,
+   "lon": -106.631395,
+   "dishes": [
+    "pav bhaji",
+    "vada pav",
+    "dabeli",
+    "mango mastani"
+   ],
+   "notes": "Mumbai-i utcai ételek és tojásételek (Grosvenor Park); éjfélig, hétvégén hajnali 1-ig nyitva.",
+   "tr": {
+    "en": {
+     "notes": "Mumbai street food and egg dishes (Grosvenor Park); open till midnight, 1 am on weekends."
+    },
+    "es": {
+     "notes": "Comida callejera de Bombay y platos de huevo (Grosvenor Park); abierto hasta medianoche, la 1:00 el fin de semana."
+    }
+   }
+  },
+  {
+   "id": "sharma",
+   "name": "Sharma Curry Express & Sweets",
+   "cuisine": "southasian",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.6,
+   "reviews": 496,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "3521 8 St E #103, Saskatoon, SK S7H 0W5",
+   "phone": "(306) 979-3900",
+   "website": "http://sharmacurryexpress.ca/",
+   "gmaps": "https://www.google.com/maps?cid=7914257136105812767",
+   "source_url": "https://saskatooneats.com/places/sharma-curry-express-and-sweets/",
+   "manual": false,
+   "lat": 52.115,
+   "lon": -106.595,
+   "dishes": [
+    "samosas",
+    "goat curry",
+    "halwa puri",
+    "jalebi"
+   ],
+   "notes": "Gyors indiai curry és édességbolt (8th St E); olcsó szamoszák és gulab jamun.",
+   "tr": {
+    "en": {
+     "notes": "Quick Indian curries and sweets shop (8th St E); cheap samosas and gulab jamun."
+    },
+    "es": {
+     "notes": "Currys indios rápidos y dulces (8th St E); samosas baratas y gulab jamun."
+    }
+   }
+  },
+  {
+   "id": "littlespice",
+   "name": "Little Spice",
+   "cuisine": "southasian",
+   "tier": 2,
+   "tier_est": true,
+   "rating": 4.5,
+   "reviews": 646,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ]
+   },
+   "address": "113 3 Ave S, Saskatoon, SK S7K 1L6",
+   "phone": "(306) 986-7333",
+   "website": "https://littlespicesaskatoon.ca/",
+   "gmaps": "https://www.google.com/maps?cid=9476071600322744440",
+   "source_url": "https://saskatooneats.com/places/little-spice/",
+   "manual": false,
+   "lat": 52.128,
+   "lon": -106.663,
+   "dishes": [
+    "Indian buffet",
+    "lamb biryani",
+    "fish pakora",
+    "butter naan"
+   ],
+   "notes": "Indiai ebédbüfé a belvárosban (3rd Ave S).",
+   "tr": {
+    "en": {
+     "notes": "Indian lunch buffet downtown (3rd Ave S)."
+    },
+    "es": {
+     "notes": "Bufé indio de almuerzo en el centro (3rd Ave S)."
+    }
+   }
+  },
+  {
+   "id": "krishna",
+   "name": "Krishna Dosa",
+   "cuisine": "southasian",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.4,
+   "reviews": 46,
+   "hours": {
+    "mon": [
+     [
+      "11:30",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "22:00"
+     ]
+    ],
+    "wed": [],
+    "thu": [
+     [
+      "11:30",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "22:00"
+     ]
+    ]
+   },
+   "address": "217 33rd St W, Saskatoon, SK S7L 0V2",
+   "phone": "(306) 244-4766",
+   "website": "https://www.krishnadosayxe.ca/",
+   "gmaps": "https://www.google.com/maps?cid=15944428472710943227",
+   "source_url": "https://saskatooneats.com/places/krishna-dosa-saskatoon/",
+   "manual": false,
+   "lat": 52.143673,
+   "lon": -106.673146,
+   "dishes": [
+    "masala dosa",
+    "kothu parotta",
+    "medu vada",
+    "sambar"
+   ],
+   "notes": "Dél-indiai és tamil konyha: dosa és kothu parotta (33rd St W).",
+   "tr": {
+    "en": {
+     "notes": "South Indian and Tamil cooking: dosa and kothu parotta (33rd St W)."
+    },
+    "es": {
+     "notes": "Cocina del sur de la India y tamil: dosa y kothu parotta (33rd St W)."
+    }
+   }
+  },
+  {
+   "id": "savoryspoon",
+   "name": "Da Savory Spoon",
+   "cuisine": "southasian",
+   "tier": 2,
+   "tier_est": true,
+   "rating": 4.7,
+   "reviews": 389,
+   "hours": {
+    "mon": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "wed": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "01:00"
+     ],
+     [
+      "11:00",
+      "24:00"
+     ]
+    ]
+   },
+   "address": "3016 Meadows Pkwy #20, Saskatoon, SK S7V 0R6",
+   "phone": "(306) 955-2224",
+   "website": "https://dasavoryspoon.com/",
+   "gmaps": "https://www.google.com/maps?cid=6244052605948409015",
+   "source_url": "https://saskatooneats.com/places/da-savory-spoon/",
+   "manual": false,
+   "lat": 52.092,
+   "lon": -106.535,
+   "dishes": [
+    "butter chicken",
+    "momos",
+    "malai kofta",
+    "gajar halwa"
+   ],
+   "notes": "Elegánsabb indiai étterem nepáli momóval (Rosewood); minden nap hajnali 1-ig nyitva.",
+   "tr": {
+    "en": {
+     "notes": "Smarter Indian restaurant with Nepali momos (Rosewood); open till 1 am daily."
+    },
+    "es": {
+     "notes": "Restaurante indio más elegante con momos nepalíes (Rosewood); abierto hasta la 1:00 todos los días."
+    }
+   }
   }
  ]
 }

@@ -8,7 +8,7 @@ const UI = {
     htmlTitle: "Ázsiai éttermek – Saskatoon", h1: "🥢 Ázsiai éttermek", sub: "Saskatoon · legjobb ár-érték arány",
     list: "Lista", map: "Térkép", search: "Keresés (név, étel, cím)…",
     all: "Mind", openNow: "🟢 Most nyitva", t1: "$ olcsó", t2: "$$ közepes", t3: "$$$ igényes",
-    cu: { viet: "Vietnámi", chinese: "Kínai", japanese: "Japán", korean: "Koreai", sea: "Thai / burmai", fusion: "Fúziós", buffet: "Büfé" },
+    cu: { viet: "Vietnámi", chinese: "Kínai", japanese: "Japán", korean: "Koreai", sea: "Thai / burmai", filipino: "Filippínó", southasian: "Indiai / nepáli", fusion: "Fúziós", buffet: "Büfé" },
     sortBy: "Rendezés", s_score: "értékelés", s_tier: "ár", s_name: "név", s_open: "nyitva",
     reviews: (n) => `${n.toLocaleString("hu-HU")} értékelés`, noRating: "még nincs Google-értékelés",
     tierEst: "becsült árszint", tierG: "Google árszint",
@@ -28,7 +28,7 @@ const UI = {
     htmlTitle: "Asian restaurants – Saskatoon", h1: "🥢 Asian restaurants", sub: "Saskatoon · best value for money",
     list: "List", map: "Map", search: "Search (name, dish, address)…",
     all: "All", openNow: "🟢 Open now", t1: "$ cheap", t2: "$$ mid-range", t3: "$$$ upscale",
-    cu: { viet: "Vietnamese", chinese: "Chinese", japanese: "Japanese", korean: "Korean", sea: "Thai / Burmese", fusion: "Fusion", buffet: "Buffet" },
+    cu: { viet: "Vietnamese", chinese: "Chinese", japanese: "Japanese", korean: "Korean", sea: "Thai / Burmese", filipino: "Filipino", southasian: "Indian / Nepali", fusion: "Fusion", buffet: "Buffet" },
     sortBy: "Sort by", s_score: "rating", s_tier: "price", s_name: "name", s_open: "open",
     reviews: (n) => `${n.toLocaleString("en-CA")} reviews`, noRating: "no Google rating yet",
     tierEst: "estimated price level", tierG: "Google price level",
@@ -48,7 +48,7 @@ const UI = {
     htmlTitle: "Restaurantes asiáticos – Saskatoon", h1: "🥢 Restaurantes asiáticos", sub: "Saskatoon · mejor relación calidad-precio",
     list: "Lista", map: "Mapa", search: "Buscar (nombre, plato, dirección)…",
     all: "Todo", openNow: "🟢 Abierto ahora", t1: "$ barato", t2: "$$ medio", t3: "$$$ elegante",
-    cu: { viet: "Vietnamita", chinese: "China", japanese: "Japonesa", korean: "Coreana", sea: "Tailandesa / birmana", fusion: "Fusión", buffet: "Bufé" },
+    cu: { viet: "Vietnamita", chinese: "China", japanese: "Japonesa", korean: "Coreana", sea: "Tailandesa / birmana", filipino: "Filipina", southasian: "India / nepalí", fusion: "Fusión", buffet: "Bufé" },
     sortBy: "Ordenar por", s_score: "valoración", s_tier: "precio", s_name: "nombre", s_open: "abierto",
     reviews: (n) => `${n.toLocaleString("es-ES")} reseñas`, noRating: "aún sin valoración de Google",
     tierEst: "nivel de precio estimado", tierG: "nivel de precio de Google",
@@ -75,7 +75,7 @@ function pickLang() {
   return LANGS.includes(nav) ? nav : "en";
 }
 
-const PIN = { viet: "🍜", chinese: "🥟", japanese: "🍣", korean: "🍗", sea: "🍛", fusion: "✨", buffet: "🍱" };
+const PIN = { viet: "🍜", chinese: "🥟", japanese: "🍣", korean: "🍗", sea: "🥥", filipino: "🍖", southasian: "🍛", fusion: "✨", buffet: "🍱" };
 const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
 const state = { items: [], checked: null, ratingsDate: null, tier: "all", cuisine: "all", openOnly: false, sort: "score", q: "", map: null, markers: [], lang: pickLang() };
 const t = () => UI[state.lang];
