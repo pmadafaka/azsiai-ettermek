@@ -3114,6 +3114,379 @@
      "notes": "Gran bufé asiático y occidental, con sushi y helado. Cerrado los lunes."
     }
    }
+  },
+  {
+   "id": "loqui",
+   "name": "Loqui",
+   "cuisine": "fusion",
+   "tier": 3,
+   "tier_est": false,
+   "rating": 4.7,
+   "reviews": 587,
+   "hours": {
+    "mon": [
+     [
+      "17:00",
+      "21:30"
+     ]
+    ],
+    "tue": [
+     [
+      "17:00",
+      "21:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "21:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "17:00",
+      "21:30"
+     ]
+    ]
+   },
+   "address": "312 Avenue C S, Saskatoon, SK S7M 1N4",
+   "phone": "(306) 955-8255",
+   "website": "http://www.loqui.ca/",
+   "gmaps": "https://www.google.com/maps?cid=1947047652001154267",
+   "source_url": "https://saskatooneats.com/places/loqui/",
+   "lat": 52.126953,
+   "lon": -106.673468,
+   "dishes": [
+    "khao soi",
+    "bao buns",
+    "tuna tartare",
+    "short rib tacos"
+   ],
+   "notes": "Nemzetközi, főleg ázsiai ihletésű konyha saskatchewani alapanyagokból, nyitott konyhával és nagy terasszal (Riversdale). Sok vegán étel; foglalás ajánlott (loqui.ca).",
+   "tr": {
+    "en": {
+     "notes": "Globally inspired, mostly Asian-leaning cooking with Saskatchewan ingredients, open kitchen and a big patio (Riversdale). Many vegan dishes; reservations recommended (loqui.ca)."
+    },
+    "es": {
+     "notes": "Cocina de inspiración internacional, sobre todo asiática, con ingredientes de Saskatchewan, cocina abierta y gran terraza (Riversdale). Muchos platos veganos; se recomienda reservar (loqui.ca)."
+    }
+   }
+  },
+  {
+   "id": "heymala",
+   "name": "Hey! MaLa Town Hot Pot & Fried Chicken",
+   "cuisine": "fusion",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.9,
+   "reviews": 581,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ]
+   },
+   "address": "2105 8 St E #2, Saskatoon, SK S7H 0T8",
+   "phone": "(306) 954-7888",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=9363902668129582355",
+   "source_url": "https://saskatooneats.com/places/hey-mala-town-hot-pot-and-fried-chicken/",
+   "lat": 52.116,
+   "lon": -106.624,
+   "dishes": [
+    "malatang",
+    "tom yum broth",
+    "fried chicken",
+    "boba"
+   ],
+   "notes": "Malatang: magad válogatod össze a hozzávalókat, súly szerint fizetsz; mellé sült csirke és bubble tea. 4.9 csillag, hétvégén éjfélig nyitva.",
+   "tr": {
+    "en": {
+     "notes": "Malatang: pick your own ingredients and pay by weight; plus fried chicken and bubble tea. 4.9 stars, open till midnight on weekends."
+    },
+    "es": {
+     "notes": "Malatang: eliges tus ingredientes y pagas por peso; además pollo frito y bubble tea. 4,9 estrellas, abierto hasta medianoche el fin de semana."
+    }
+   }
+  },
+  {
+   "id": "totcafe",
+   "name": "TOT Café",
+   "cuisine": "fusion",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.5,
+   "reviews": 536,
+   "hours": {
+    "mon": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "08:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "08:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "address": "513 Cope Way #40, Saskatoon, SK S7T 0G3",
+   "phone": "(306) 242-2224",
+   "website": "http://totcafeyxe.square.site/",
+   "gmaps": "https://www.google.com/maps?cid=6762588656851715197",
+   "source_url": "https://saskatooneats.com/places/tot-cafe/",
+   "lat": 52.08448,
+   "lon": -106.644897,
+   "dishes": [
+    "Korean fried chicken",
+    "eggs benny",
+    "Crispy Chicken Chipotle"
+   ],
+   "notes": "Koreai–nyugati fúziós kávézó (Stonebridge): reggeli, brunch és koreai sült csirke; van terasz, kutyabarát.",
+   "tr": {
+    "en": {
+     "notes": "Korean–Western fusion café (Stonebridge): breakfast, brunch and Korean fried chicken; patio, dog-friendly."
+    },
+    "es": {
+     "notes": "Café de fusión coreana y occidental (Stonebridge): desayuno, brunch y pollo frito coreano; terraza, admite perros."
+    }
+   }
+  },
+  {
+   "id": "waves",
+   "name": "Waves Poke + Press",
+   "cuisine": "fusion",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.4,
+   "reviews": 42,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "3207 Preston Ave S #10, Saskatoon, SK S7V 0B7",
+   "phone": "(306) 979-8866",
+   "website": "https://www.waves-pokebar.com/",
+   "gmaps": "https://www.google.com/maps?cid=13205904617241452644",
+   "source_url": "https://saskatooneats.com/places/waves-poke-press/",
+   "lat": 52.085,
+   "lon": -106.621,
+   "dishes": [
+    "poke bowl",
+    "salmon",
+    "ramen",
+    "soft-serve"
+   ],
+   "notes": "Hawaii–japán poke tálak friss hozzávalókkal, ramen és fagylalt (Stonebridge); még kevés értékelés.",
+   "tr": {
+    "en": {
+     "notes": "Hawaiian–Japanese poke bowls with fresh ingredients, ramen and soft-serve (Stonebridge); few reviews so far."
+    },
+    "es": {
+     "notes": "Boles de poke hawaiano-japonés con ingredientes frescos, ramen y helado (Stonebridge); aún pocas reseñas."
+    }
+   }
+  },
+  {
+   "id": "noodlebox",
+   "name": "Noodlebox",
+   "cuisine": "fusion",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.3,
+   "reviews": 169,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "address": "3014 Meadows Pkwy #40, Saskatoon, SK S7V 0R6",
+   "phone": "(306) 952-1477",
+   "website": "https://www.noodlebox.ca/saskatchewan",
+   "gmaps": "https://www.google.com/maps?cid=7902200559821804556",
+   "source_url": "https://saskatooneats.com/places/noodlebox/",
+   "lat": 52.092164,
+   "lon": -106.534511,
+   "dishes": [
+    "spicy peanut noodle box",
+    "pad thai",
+    "ginger beef box"
+   ],
+   "notes": "Pánázsiai wok-tészta dobozban, állítható csípősséggel (Rosewood); gyors és olcsó.",
+   "tr": {
+    "en": {
+     "notes": "Pan-Asian wok noodles in a box with adjustable spice (Rosewood); quick and cheap."
+    },
+    "es": {
+     "notes": "Fideos al wok panasiáticos en caja, con picante a elegir (Rosewood); rápido y barato."
+    }
+   }
   }
  ]
 }
