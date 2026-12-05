@@ -3685,80 +3685,6 @@
    }
   },
   {
-   "id": "bibim",
-   "name": "Bibim YXE",
-   "cuisine": "korean",
-   "tier": 1,
-   "tier_est": true,
-   "rating": null,
-   "reviews": 0,
-   "hours": {
-    "mon": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "tue": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "wed": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "thu": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "fri": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "sat": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "sun": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ]
-   },
-   "address": "330 Silverwood Rd, Saskatoon, SK",
-   "phone": null,
-   "website": "https://www.instagram.com/yxe.bibim/",
-   "gmaps": null,
-   "source_url": "https://www.instagram.com/yxe.bibim/",
-   "manual": true,
-   "lat": 52.180465,
-   "lon": -106.61888,
-   "dishes": [
-    "bibimbap",
-    "beef bulgogi rice bowl"
-   ],
-   "notes": "Rejtett gyöngyszem: egy kisbolt belsejében működő koreai konyha (Silverwood Heights). A helyi Facebook-csoportban a bibimbapot és a bulgogit dicsérik: bőséges adag, jó ár. Google-értékelés még nincs; a nyitvatartás az Instagramjuk szerint naponta 11–21.",
-   "tr": {
-    "en": {
-     "notes": "Hidden gem: a Korean kitchen inside a convenience store (Silverwood Heights). Locals on Facebook praise the bibimbap and bulgogi: big portions, fair prices. No Google rating yet; hours per their Instagram: daily 11 am–9 pm."
-    },
-    "es": {
-     "notes": "Joya escondida: cocina coreana dentro de una tienda de conveniencia (Silverwood Heights). En Facebook elogian el bibimbap y el bulgogi: raciones grandes y buen precio. Aún sin valoración de Google; horario según su Instagram: todos los días 11–21."
-    }
-   }
-  },
-  {
    "id": "snowy",
    "name": "Snowy Village (Pacific Ave)",
    "cuisine": "korean",
@@ -5395,6 +5321,978 @@
     },
     "es": {
      "notes": "Restaurante indio más elegante con momos nepalíes (Rosewood); abierto hasta la 1:00 todos los días."
+    }
+   }
+  },
+  {
+   "id": "saffron",
+   "name": "Saffron Persian Kitchen + Bar",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.8,
+   "reviews": 460,
+   "hours": {
+    "mon": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ],
+    "thu": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ],
+    "fri": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ]
+   },
+   "address": "1013 Broadway Ave, Saskatoon, SK S7N 1C1",
+   "phone": "(306) 914-8965",
+   "website": "https://saffron-restaurant.ca/",
+   "gmaps": "https://www.google.com/maps?cid=6206559376087701027",
+   "source_url": "https://saskatooneats.com/places/saffron-persian-kitchen-bar/",
+   "manual": false,
+   "lat": 52.115263,
+   "lon": -106.656497,
+   "dishes": [
+    "koobideh kabab",
+    "joojeh kabab",
+    "lamb shank",
+    "kashk-e bademjan"
+   ],
+   "notes": "Perzsa étterem a Broadway-n: kebabok, báránycsülök, padlizsánkrém; ingyen sáfrányos tea, pisztáciás torta.",
+   "tr": {
+    "en": {
+     "notes": "Persian restaurant on Broadway: kababs, lamb shank, eggplant dip; complimentary saffron tea and pistachio cake."
+    },
+    "es": {
+     "notes": "Restaurante persa en Broadway: kebabs, jarrete de cordero, crema de berenjena; té de azafrán de cortesía y tarta de pistacho."
+    }
+   }
+  },
+  {
+   "id": "botte",
+   "name": "Botté Persian Café & Chai Bar",
+   "cuisine": "mideast",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.7,
+   "reviews": 671,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "10:00",
+      "23:30"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "23:30"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "23:30"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "23:30"
+     ]
+    ]
+   },
+   "address": "123 Avenue B S #117, Saskatoon, SK S7M 5X6",
+   "phone": "(306) 281-8000",
+   "website": "https://www.tastebotte.com/",
+   "gmaps": "https://www.google.com/maps?cid=9692607306067048374",
+   "source_url": "https://saskatooneats.com/places/botte-persian-cafe/",
+   "manual": false,
+   "lat": 52.12823,
+   "lon": -106.672126,
+   "dishes": [
+    "koobideh wrap",
+    "saffron rice pudding",
+    "baklava",
+    "chai latte"
+   ],
+   "notes": "Perzsa kávézó és teázó Riversdale-ben: brunch, könnyű ételek, perzsa sütemények; késő estig nyitva. Hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Persian café and chai bar in Riversdale: brunch, light meals and Persian sweets; open late. Closed Mondays."
+    },
+    "es": {
+     "notes": "Café y bar de té persa en Riversdale: brunch, platos ligeros y dulces persas; abierto hasta tarde. Cerrado los lunes."
+    }
+   }
+  },
+  {
+   "id": "afra",
+   "name": "AFRA Grill",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.9,
+   "reviews": 124,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "thu": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "fri": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ]
+   },
+   "address": "123 Avenue B S #115, Saskatoon, SK S7M 1M2",
+   "phone": "(306) 802-5540",
+   "website": "https://afragrillcatering.com/",
+   "gmaps": "https://www.google.com/maps?cid=4245020559703024957",
+   "source_url": "https://saskatooneats.com/places/afra-grill-and-catering/",
+   "manual": false,
+   "lat": 52.12823,
+   "lon": -106.672126,
+   "dishes": [
+    "joojeh kabab",
+    "lamb shank",
+    "kashk-e bademjan"
+   ],
+   "notes": "Perzsa grill (Riversdale), 4.9 csillag: házias, gondosan elkészített kebabok. Hétfőn zárva.",
+   "tr": {
+    "en": {
+     "notes": "Persian grill (Riversdale), 4.9 stars: home-style, carefully cooked kababs. Closed Mondays."
+    },
+    "es": {
+     "notes": "Parrilla persa (Riversdale), 4,9 estrellas: kebabs caseros y bien hechos. Cerrado los lunes."
+    }
+   }
+  },
+  {
+   "id": "kabuli",
+   "name": "Kabuli Afghan Cuisine & Café",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.9,
+   "reviews": 269,
+   "hours": {
+    "mon": [],
+    "tue": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "14:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "14:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "325 3rd Ave N, Saskatoon, SK S7K 2H9",
+   "phone": "(306) 203-6317",
+   "website": "http://kabuli.ca/",
+   "gmaps": "https://www.google.com/maps?cid=18011425392910788435",
+   "source_url": "https://saskatooneats.com/places/kabuli-authentic-afghan-cuisine-and-cafe/",
+   "manual": false,
+   "lat": 52.132708,
+   "lon": -106.660552,
+   "dishes": [
+    "kabuli pulao",
+    "mantu",
+    "bolani",
+    "chapli kabab"
+   ],
+   "notes": "Afgán konyha (belváros-észak), 4.9 csillag: kabuli pulao és mantu (afgán gombóc). Hétfőn zárva, délután 2-től nyit.",
+   "tr": {
+    "en": {
+     "notes": "Afghan kitchen (north downtown), 4.9 stars: kabuli pulao and mantu dumplings. Closed Mondays; opens at 2 pm."
+    },
+    "es": {
+     "notes": "Cocina afgana (norte del centro), 4,9 estrellas: kabuli pulao y mantu. Cerrado los lunes; abre a las 14:00."
+    }
+   }
+  },
+  {
+   "id": "afghankabob",
+   "name": "Afghan Kabob & Donair",
+   "cuisine": "mideast",
+   "tier": 2,
+   "tier_est": false,
+   "rating": 4.4,
+   "reviews": 920,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "13:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "13:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "100 2 Ave S #3, Saskatoon, SK S7K 3S9",
+   "phone": "(306) 477-2255",
+   "website": "http://afghankabob.ca/",
+   "gmaps": "https://www.google.com/maps?cid=15369041471412262334",
+   "source_url": "https://saskatooneats.com/places/afghan-kabob-and-donair/",
+   "manual": false,
+   "lat": 52.129,
+   "lon": -106.663,
+   "dishes": [
+    "Afghan kabob platter",
+    "lamb shank",
+    "donair",
+    "falafel"
+   ],
+   "notes": "Bőséges afgán kebabtálak a belvárosban; családi tál 5 főre is van.",
+   "tr": {
+    "en": {
+     "notes": "Generous Afghan kabob platters downtown; there's even a platter for five."
+    },
+    "es": {
+     "notes": "Generosas bandejas de kebab afgano en el centro; hay incluso una bandeja para cinco."
+    }
+   }
+  },
+  {
+   "id": "syria",
+   "name": "Taste of Syria",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.8,
+   "reviews": 769,
+   "hours": {
+    "mon": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "13:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "2605 Broadway Ave, Saskatoon, SK S7J 0Z4",
+   "phone": "(306) 477-0010",
+   "website": "http://www.tasteofsyria.ca/",
+   "gmaps": "https://www.google.com/maps?cid=5755556833948309530",
+   "source_url": "https://saskatooneats.com/places/taste-of-syria/",
+   "manual": false,
+   "lat": 52.096395,
+   "lon": -106.656342,
+   "dishes": [
+    "shawarma platter",
+    "Arabic chicken shawarma wrap",
+    "baklava"
+   ],
+   "notes": "Családi szír étterem (Avalon): hiteles shawarma és baklava.",
+   "tr": {
+    "en": {
+     "notes": "Family-run Syrian restaurant (Avalon): authentic shawarma and baklava."
+    },
+    "es": {
+     "notes": "Restaurante sirio familiar (Avalon): shawarma auténtico y baklava."
+    }
+   }
+  },
+  {
+   "id": "ishtar",
+   "name": "Star of Ishtar",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.6,
+   "reviews": 392,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "507 Gray Ave, Saskatoon, SK S7N 2H8",
+   "phone": "(306) 979-9788",
+   "website": "https://www.starishtar.ca/",
+   "gmaps": "https://www.google.com/maps?cid=12170529639147890894",
+   "source_url": "https://saskatooneats.com/places/star-of-ishtar-restaurant/",
+   "manual": false,
+   "lat": 52.139497,
+   "lon": -106.594808,
+   "dishes": [
+    "lentil soup",
+    "dolma",
+    "lamb chops",
+    "half chicken"
+   ],
+   "notes": "Iraki-asszír konyha (Gray Ave): lencseleves, dolma, báránykaraj; ingyen tea.",
+   "tr": {
+    "en": {
+     "notes": "Iraqi-Assyrian cooking (Gray Ave): lentil soup, dolma, lamb chops; complimentary tea."
+    },
+    "es": {
+     "notes": "Cocina iraquí-asiria (Gray Ave): sopa de lentejas, dolma, chuletas de cordero; té de cortesía."
+    }
+   }
+  },
+  {
+   "id": "baghdad",
+   "name": "Baghdad Restaurant",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.8,
+   "reviews": 1085,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ]
+   },
+   "address": "210 Slimmon Rd #20, Saskatoon, SK S7V 0L7",
+   "phone": "(306) 952-0570",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=7556550325506331500",
+   "source_url": "https://saskatooneats.com/places/baghdad-restaurant/",
+   "manual": false,
+   "lat": 52.097959,
+   "lon": -106.565134,
+   "dishes": [
+    "sumac lamb chops",
+    "hummus",
+    "falafel",
+    "baklava"
+   ],
+   "notes": "Iraki étterem (Rosewood), 1000+ értékelés: nagy adagok, kebab, humusz, hagyományos teaszertartás.",
+   "tr": {
+    "en": {
+     "notes": "Iraqi restaurant (Rosewood), 1,000+ reviews: big portions, kebabs, hummus and traditional tea."
+    },
+    "es": {
+     "notes": "Restaurante iraquí (Rosewood), más de 1.000 reseñas: raciones grandes, kebabs, hummus y té tradicional."
+    }
+   }
+  },
+  {
+   "id": "turkish",
+   "name": "Golden Turkish Kitchen",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.5,
+   "reviews": 182,
+   "hours": {
+    "mon": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ]
+   },
+   "address": "401 Ledingham Way #40, Saskatoon, SK S7V 0A7",
+   "phone": "(306) 652-0818",
+   "website": "https://goldenturkishkitchen.com/",
+   "gmaps": "https://www.google.com/maps?cid=17395619378281238045",
+   "source_url": "https://saskatooneats.com/places/golden-turkish-kitchen/",
+   "manual": false,
+   "lat": 52.09134,
+   "lon": -106.570181,
+   "dishes": [
+    "pide",
+    "lahmacun",
+    "manti",
+    "köfte"
+   ],
+   "notes": "Török konyha (Evergreen): pide, lahmacun, manti és köfte.",
+   "tr": {
+    "en": {
+     "notes": "Turkish kitchen (Evergreen): pide, lahmacun, manti and köfte."
+    },
+    "es": {
+     "notes": "Cocina turca (Evergreen): pide, lahmacun, manti y köfte."
+    }
+   }
+  },
+  {
+   "id": "superdonair",
+   "name": "Super Donair",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.9,
+   "reviews": 526,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "02:00"
+     ],
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "702 Broadway Ave, Saskatoon, SK S7N 1B4",
+   "phone": "(306) 954-9492",
+   "website": "https://orders.iorders.online/super-donair-broadway",
+   "gmaps": "https://www.google.com/maps?cid=7717974330322567375",
+   "source_url": "https://saskatooneats.com/places/super-donair-nutana/",
+   "manual": false,
+   "lat": 52.118689,
+   "lon": -106.657157,
+   "dishes": [
+    "donair",
+    "lamb shawarma",
+    "falafel wrap",
+    "mango shake"
+   ],
+   "notes": "A legjobbra értékelt donairos (Broadway), 4.9 csillag; hétvégén hajnali 2-ig nyitva.",
+   "tr": {
+    "en": {
+     "notes": "Top-rated donair shop (Broadway), 4.9 stars; open till 2 am on weekends."
+    },
+    "es": {
+     "notes": "La donair mejor valorada (Broadway), 4,9 estrellas; abierto hasta las 2:00 el fin de semana."
+    }
+   }
+  },
+  {
+   "id": "reemstar",
+   "name": "Reem Star Shawarma",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": false,
+   "rating": 4.8,
+   "reviews": 575,
+   "hours": {
+    "mon": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "thu": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "fri": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "13:30",
+      "21:00"
+     ]
+    ]
+   },
+   "address": "1005 Broadway Ave, Saskatoon, SK S7N 1C1",
+   "phone": "(306) 952-1680",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=16953878414989136961",
+   "source_url": "https://saskatooneats.com/places/reem-star-shawarma/",
+   "manual": false,
+   "lat": 52.11541,
+   "lon": -106.656283,
+   "dishes": [
+    "chicken shawarma",
+    "falafel",
+    "garlic sauce"
+   ],
+   "notes": "Friss shawarma és falafel a Broadway-n; este 11-ig nyitva.",
+   "tr": {
+    "en": {
+     "notes": "Fresh shawarma and falafel on Broadway; open till 11 pm."
+    },
+    "es": {
+     "notes": "Shawarma y falafel frescos en Broadway; abierto hasta las 23:00."
+    }
+   }
+  },
+  {
+   "id": "s786",
+   "name": "786 Shawarma",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.6,
+   "reviews": 1024,
+   "hours": {
+    "mon": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "thu": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "fri": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "20:30"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "20:30"
+     ]
+    ]
+   },
+   "address": "234 Primrose Dr, Saskatoon, SK S7K 6Y6",
+   "phone": "(306) 933-3980",
+   "website": null,
+   "gmaps": "https://www.google.com/maps?cid=2352489124084660900",
+   "source_url": "https://saskatooneats.com/places/786-shawarma/",
+   "manual": false,
+   "lat": 52.171923,
+   "lon": -106.634066,
+   "dishes": [
+    "lamb shawarma",
+    "donair",
+    "pickled turnips"
+   ],
+   "notes": "Népszerű shawarmázó északon (Primrose Dr), 1000+ értékelés, nagy adagok.",
+   "tr": {
+    "en": {
+     "notes": "Popular shawarma spot in the north end (Primrose Dr), 1,000+ reviews, big portions."
+    },
+    "es": {
+     "notes": "Shawarma popular en el norte (Primrose Dr), más de 1.000 reseñas, raciones grandes."
+    }
+   }
+  },
+  {
+   "id": "malabar",
+   "name": "Malabar Mandi House",
+   "cuisine": "mideast",
+   "tier": 1,
+   "tier_est": true,
+   "rating": 4.8,
+   "reviews": 63,
+   "hours": {
+    "mon": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ]
+   },
+   "address": "330 Silverwood Rd, Saskatoon, SK S7K 6Y4",
+   "phone": "(306) 371-9450",
+   "website": "https://www.malabarmandisaskatoon.com/",
+   "gmaps": "https://www.google.com/maps?cid=12817868643266092915",
+   "source_url": "https://saskatooneats.com/places/malabar-mandi-house-restaurant/",
+   "manual": false,
+   "lat": 52.180465,
+   "lon": -106.61888,
+   "dishes": [
+    "beef mandi",
+    "chicken mandi",
+    "lamb shank"
+   ],
+   "notes": "Arab mandi (fűszeres rizs sült hússal), 100% halal (Silverwood Heights, egy kisbolt épületében); minden nap éjfélig nyitva.",
+   "tr": {
+    "en": {
+     "notes": "Arabian mandi (spiced rice with roast meat), 100% halal (Silverwood Heights, in a convenience-store building); open till midnight daily."
+    },
+    "es": {
+     "notes": "Mandi árabe (arroz especiado con carne asada), 100 % halal (Silverwood Heights, junto a una tienda); abierto hasta medianoche todos los días."
     }
    }
   }
